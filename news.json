@@ -1,5 +1,604 @@
 [
   {
+    "title": "از مسافران ریلی در بخش‌هایی از بریتانیا خواسته شد به دلیل اختلال و سرویس‌های «بسیار شلوغ» سفر نکنند.",
+    "summary": "انتظار می رود خدمات LNER در روز یکشنبه \"به طور استثنایی شلوغ\" باشد",
+    "content": [
+      "انتظار می رود خدمات LNER در روز یکشنبه \"به طور استثنایی شلوغ\" باشد",
+      "از مسافران راه آهن خواسته شده است که روز یکشنبه در شمال انگلیس سفر نکنند و انتظار می رود \"وقفه شدید\" وجود داشته باشد.",
+      "راه‌آهن ملی و راه‌آهن شمال شرق لندن (LNER) هشدارهایی درباره خدمات «بسیار شلوغ» در منطقه و مسیرهای اسکاتلند صادر کرده‌اند.",
+      "مشکلات ناشی از ترکیبی از کمبود کارکنان، کارهای مهندسی و اقدامات صنعتی است.",
+      "تاریخ 27 دسامبر در حال حاضر به طور سنتی یک روز شلوغ در جاده ها و راه آهن است که مسافران جشنی بین برنامه های کریسمس و شب سال نو در حال حرکت هستند.",
+      "برخی از سرویس‌ها تا روز یکشنبه با تأخیر مواجه بودند، وب‌سایت LNER 26 سرویس را با تأخیر یا تغییرات جزئی و 15 سرویس شمالی بین منچستر پیکادلی و کرو را فهرست کرده است.",
+      "راه آهن ملی گفت که خط اصلی ساحل شرقی بین دانکاستر، یورک، دارلینگتون، نیوکاسل و ادینبورگ، و خدمات در شمال غرب انگلیس به ویژه مختل خواهد شد.",
+      "این آژانس افزود: در مواردی که پیش بینی می شود مشکلاتی وجود داشته باشد، قطارها به طور قابل توجهی با اختلال مواجه می شوند و انتظار می رود قطارهایی که تردد می کنند بسیار شلوغ باشند و ما به شما اکیدا توصیه می کنیم در صورت امکان از سفر خودداری کنید."
+    ],
+    "title_en": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "summary_en": "LNER services are expected to be \"exceptionally busy\" on Sunday",
+    "content_en": [
+      "LNER services are expected to be \"exceptionally busy\" on Sunday",
+      "Rail passengers have been asked not to travel in northern England on Sunday with \"severe disruption\" expected.",
+      "National Rail and London North Eastern Railway (LNER) have issued advisories warning of \"extremely busy\" services in the region and routes into Scotland.",
+      "The problems have been caused by a mixture of staffing shortages, engineering works and industrial action.",
+      "The date 27 December is already a traditionally busy day on the roads and railways with festive travellers on the move between their Christmas and New Year's Eve plans.",
+      "Some services were already encountering delays by Sunday lunchtime, with LNER's website listing 26 services with either minor delays or alterations and 15 Northern services between Manchester Piccadilly and Crewe axed.",
+      "National Rail said the East Coast Mainline between Doncaster, York, Darlington, Newcastle and Edinburgh, and services in the north west of England, would be particularly disrupted.",
+      "The agency added: \"Where problems are expected, trains will be significantly disrupted and trains that do run are expected to be extremely busy, and we strongly advise you to avoid travelling if you can.\""
+    ],
+    "category": "macro",
+    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+    "timestamp": "2026-12-29T03:34:29.536746Z",
+    "news_id": 3660
+  },
+  {
+    "title": "تقاضا برای پول نقد در کانادا پس از هشدار حمله سایبری افزایش یافت",
+    "summary": "برخی از کانادایی‌ها گزارش کرده‌اند که در این هفته پس از اینکه اتاوا به مردم گفته بود در صورت حمله سایبری بانکداری آنلاین، مقدار کمی پول نقد را در اختیار داشته باشند، مشکل برداشت وجه را گزارش کرده‌اند.",
+    "content": [
+      "برخی از کانادایی‌ها گزارش کرده‌اند که در این هفته پس از اینکه اتاوا به مردم گفته بود در صورت حمله سایبری بانکداری آنلاین، مقدار کمی پول نقد را در اختیار داشته باشند، مشکل برداشت وجه را گزارش کرده‌اند.",
+      "بانک مرکزی کانادا افزایش تقاضای نقدی را تأیید کرده است، در حالی که چندین بانک به مشتریان اطمینان می دهند که می توانند هر گونه نوسانات تقاضا را مدیریت کنند.",
+      "مجموعه ای از حملات سایبری و قطعی فعالیت ها در هفته های اخیر نگرانی هایی را در مورد امنیت دارایی های مالی کانادایی ها ایجاد کرده است.",
+      "رسانه‌های کانادایی گزارش داده‌اند که برخی افراد نتوانسته‌اند مبالغ دقیقی را که می‌خواهند از بانک‌های خود برداشت کنند یا به آنها گفته شده است که پول نقد کافی در دست نیست.",
+      "برخی گفتند که آنها را رد کرده اند یا گفته اند که یادداشت های کوچک کافی وجود ندارد.",
+      "بانک کانادا در بیانیه‌ای به رسانه‌ها اعلام کرد که تقاضا برای برداشت پول نقد \"بیش از تقاضای تعطیلات معمولی\" افزایش یافته است و باعث شده برخی شعب با کمبود نقدینگی فیزیکی مواجه شوند.",
+      "گروه Desjardins، یک تعاونی خدمات مالی کانادایی نیز به بی‌بی‌سی گفت که تقاضای نقدینگی بیشتری در مکان‌های خاص داشته است.",
+      "دژاردین در بیانیه خود نگه داشتن پول نقد را به حفظ آب و غذا در صورت قطع برق تشبیه کرد، اما گفت که مردم باید \"احتیاط کنند\"."
+    ],
+    "title_en": "Demand for cash jumps in Canada after cyber-attack warning",
+    "summary_en": "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.",
+    "content_en": [
+      "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.",
+      "Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.",
+      "A series of cyber-attacksand outages have raised concerns in recent weeks over the security of Canadians' financial assets.",
+      "Canadian media outlets have reported that some people have been unable to withdraw the exact amounts they want from their banks, or were told there was not enough cash on hand.",
+      "Some said they were turned away or told that there were not enough small notes available.",
+      "The Bank of Canada said in a statement to media that demand to withdraw cash has surged \"over and above regular holiday demand\", leading some branches to run short on physical cash.",
+      "The Desjardins Group, a Canadian financial services cooperative, also told the BBC it has seen higher cash demand at certain locations.",
+      "In its statement, Desjardins likened keeping cash on hand to maintaining a food and water supply in case of a power outage, but said people should \"exercise caution\"."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    "timestamp": "2026-12-29T03:34:30.616964Z",
+    "news_id": 3659
+  },
+  {
+    "title": "با شروع اصلاحات، صاحبان حیوانات خانگی اطلاعات بیشتری در مورد هزینه های دامپزشکی دادند",
+    "summary": "مراکز بزرگ دامپزشکی در بریتانیا اکنون باید لیست قیمت درمان های رایج و تفکیک واضح تر برنامه های مراقبت از حیوانات خانگی را تحت قوانین جدید منتشر کنند.",
+    "content": [
+      "مراکز بزرگ دامپزشکی در بریتانیا اکنون باید لیست قیمت درمان های رایج و تفکیک واضح تر برنامه های مراقبت از حیوانات خانگی را تحت قوانین جدید منتشر کنند.",
+      "سازمان رقابت و بازار (CMA) گفت که این تغییرات با هدف کمک به صاحبان حیوانات خانگی در مقایسه بهتر هزینه ها و ارزیابی ارزش پول درمان ها انجام می شود. سازمان دیده بان امیدوار است که این امر باعث افزایش رقابت و کاهش قیمت ها شود.",
+      "آنها اولین اصلاحات عمده ای هستند که توسط CMA پس از بررسی آن در این بخش که قیمت ها تقریباً دو برابر نرخ تورم افزایش یافته است، ارائه کرد.",
+      "منتقدان هشدار داده‌اند که این اقدامات به دامپزشکان مستقل آسیب بیشتری وارد می‌کند و به نفع شش شرکتی است که بیش از دو سوم فعالیت‌ها را در اختیار دارند.",
+      "حدود 60 درصد از خانواده های بریتانیا یک حیوان خانگی دارند و CMA می گوید ارزش بخش دامپزشکی بیش از 6.7 میلیارد پوند است.",
+      "به عنوان بخشی از اقدامات، که از روز چهارشنبه به اجرا درآمد، اقدامات همچنین باید اطلاعات واضح تری در مورد گزینه های سوزاندن سوزان و هزینه های مرتبط ارائه دهد.",
+      "این اقدامات بر مشاغل دامپزشکی با 15 روش یا بیشتر تأثیر می گذارد. شرکت های کوچکتر باید تا ماه مارس تغییرات مشابهی را اعمال کنند.",
+      "سقف هزینه اولیه نسخه های کتبی از دامپزشکان به مبلغ 21.40 پوند در سال آینده اعمال خواهد شد."
+    ],
+    "title_en": "Pet owners given more information on vet costs as reforms kick in",
+    "summary_en": "Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.",
+    "content_en": [
+      "Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.",
+      "The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.",
+      "They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.",
+      "Critics have warned the measures willhit independent vets hardest and benefit the six firmsthat own more than two-thirds of practices.",
+      "About 60% of UK households own a pet and the CMA says the vets sector is worth more than Â£6.7bn.",
+      "As part of the measures, which came into force on Wednesday, practices must also provide clearer information about cremation options and associated costs.",
+      "The measures affect vet businesses with 15 practices or more. Smaller firms will have to introduce the same changes by March.",
+      "A cap on the initial cost of written prescriptions from vets at Â£21.40 will come into effect next year."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+    "timestamp": "2026-12-29T03:34:34.706029Z",
+    "news_id": 3658
+  },
+  {
+    "title": "Roblox به دلیل \"وعده های توخالی\" در مورد ایمنی کودکان شکایت کرد",
+    "summary": "کمیسیون تجارت فدرال ایالات متحده (FTC) از Roblox و رئیس آن دیوید بازوکی به اتهام انتخاب \"عمدی\" طراحی که \"درآمد و تعامل کاربر را بر ایمنی کودک اولویت می دهد\" شکایت کرده است.",
+    "content": [
+      "کمیسیون تجارت فدرال ایالات متحده (FTC) از Roblox و رئیس آن دیوید بازوکی به اتهام انتخاب \"عمدی\" طراحی که \"درآمد و تعامل کاربر را بر ایمنی کودک اولویت می دهد\" شکایت کرده است.",
+      "پلتفرم بازی که بین کودکان محبوب است، با ادعاهایی مبنی بر قرار گرفتن جوانان در معرض محتوای صریح یا مضر روبرو شده است.",
+      "در شکایت خارجی که در یک دادگاه فدرال یوتا ثبت شده است، ادعا شده است که Roblox در مورد حمایت از کودکان \"وعده های توخالی\" با عواقب \"ویرانگر\" داده است.",
+      "سخنگوی پلتفرم بازی گفت که با \"ادعاهای ناقص\" FTC مخالف است و توسط یک برنامه تایید شده توسط FTC \"متمرکز بر حریم خصوصی آنلاین کودکان\" تایید شده است.",
+      "سخنگوی این شرکت گفت: «Roblox همچنین یکی از اولین‌ها در صنعت بود که قبل از اینکه کاربران بتوانند چت کنند، نیاز به بررسی سن واقعی داشت و همان فناوری را که FTC ستایش کرده است، پیاده‌سازی کرد و ما به افزودن محافظت‌ها برای کاربران جوان‌تر ادامه خواهیم داد.»",
+      "FTC ادعا می‌کند که این سایت قانون حفاظت از حریم خصوصی آنلاین کودکان (COPPA) را با اجازه دادن به کودکان زیر 13 سال برای \"به اشتراک گذاشتن عمومی اطلاعات شخصی خود\" در چت، از جمله چت صوتی، بدون دریافت رضایت والدین، نقض کرده است.",
+      "این شکایت در نتیجه \"رفتار غیرقانونی\" این سایت ادعا می کند که \"کاربران کودک و نوجوان Roblox در معرض آسیب های وحشتناکی قرار گرفته اند، از جمله بهره برداری جنسی، نظافت و آدم ربایی.",
+      "Roblox قبلاً گفته بود که فیلترهای متنی آن، کاربران را از اشتراک‌گذاری اطلاعات شخصی، از جمله شماره تلفن و آدرس، بدون در نظر گرفتن سنشان مسدود می‌کند."
+    ],
+    "title_en": "Roblox sued for 'empty promises' over child safety",
+    "summary_en": "The US Federal Trade Commission (FTC) is suing Roblox and its boss David Baszucki for allegedly making \"deliberate\" design choices that \"prioritised revenue and user interaction over child safety\".",
+    "content_en": [
+      "The US Federal Trade Commission (FTC) is suing Roblox and its boss David Baszucki for allegedly making \"deliberate\" design choices that \"prioritised revenue and user interaction over child safety\".",
+      "The gaming platform, which is popular with children, has faced claims of young people being exposed to explicit or harmful content.",
+      "The partially redactedcomplaint,external, filed in a Utah federal court, claimed Roblox made \"empty promises\" about child protection with \"devastating\" consequences.",
+      "A spokesperson for the gaming platform said it disagreed with the FTC's \"flawed claims\" and it was certified by an FTC-approved programme \"focused on children's online privacy\".",
+      "\"Roblox was also one of the first in the industry to require a real age check before users can chat, implementing the very technology the FTC has praised, and we will keep adding protections for younger users,\" said the spokesperson.",
+      "The FTC alleges the site violated the Children's Online Privacy Protection Act (COPPA) by allowing children under 13 to \"publicly share their personal information\" in chat, including voice chat, without first getting parental consent.",
+      "The complaint alleged as a result of the site's \"unlawful conduct\" that \"child and teen users of Roblox have been subjected to appalling harms\", including sexual exploitation, grooming and kidnapping.",
+      "Roblox has previously said its text filters block users from sharing personal information, including phone numbers and addresses, regardless of their age."
+    ],
+    "category": "trade",
+    "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+    "timestamp": "2026-12-29T03:34:36.005270Z",
+    "news_id": 3657
+  },
+  {
+    "title": "\"حتی سوار ون او شدم\": چگونه قبل از تحویل پول نقد علائم کلاهبرداری را دیدم",
+    "summary": "ام چیکان در حال بدی بود که مردی در خانه اش را زد و ادعا کرد سقفش مشکل دارد. \"گفتم چی میخوای؟\" من خیلی خوب نبودم\" او می گوید.",
+    "content": [
+      "ام چیکان در حال بدی بود که مردی در خانه اش را زد و ادعا کرد سقفش مشکل دارد. \"گفتم چی میخوای؟\" من خیلی خوب نبودم\" او می گوید.",
+      "اما او او را جذاب یافت. \"او بسیار دلپذیر بود و از باغ من بسیار تعریف می کرد.",
+      "\"وقتی کسی خوب است، از شما تعریف و تمجید می کند و به شما کمک می کند، فکر نمی کنید که او قصد دارد از شما کلاهبرداری کند.\"",
+      "مرد به او گفت بخشی از سقفش باید تعمیر شود. او گفت: \"این فوری است. ما باید این کار را انجام دهیم. من حتی سوار ون او شدم.",
+      "ام، دامپزشک حیوانات کوچک، می‌گوید: «من به او گفتم: «امیدوارم قصد ربودن من را ندارید، زیرا من ارزش زیادی ندارم».",
+      "او را به خانه ای نزدیک برد تا به کارهایی که در آنجا انجام می داد نگاه کند.",
+      "بعد از یک ساعت گپ زدن، ام موافقت کرد که روز بعد وقتی مرد برای تعمیر سقفش برمی‌گردد، 700 پوند پول نقد بپردازد.",
+      "اما وقتی او رفت، توصیه‌هایی که در رازهای کلاهبرداری رادیو بی‌بی‌سی 4 شنیده بود، در ذهنش نقش بست."
+    ],
+    "title_en": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+    "summary_en": "Em Chikan was in a bad mood when a man knocked on her door claiming there was a problem with her roof. \"I said 'what do you want?' I wasn't very nice,\" she says.",
+    "content_en": [
+      "Em Chikan was in a bad mood when a man knocked on her door claiming there was a problem with her roof. \"I said 'what do you want?' I wasn't very nice,\" she says.",
+      "But she found him to be charming. \"He was just so very pleasant and very complimentary of my garden.",
+      "\"When someone is being nice, paying you compliments and offering to help, you don't think that they would be trying to scam you.\"",
+      "The man told her part of her roof needed to be repaired. \"He was like 'that's urgent. We need to get that done'...I even got into his van\".",
+      "\"I said to him 'I hope you are not planning to kidnap me because I'm not worth very much',\" says Em, a small animal vet.",
+      "He drove her to a nearby house to look at work he was carrying out there.",
+      "After an hour chatting, Em agreed she would pay the man Â£700 cash when he came back to repair her roof the next day.",
+      "But when he left, advice she had heard onBBC Radio 4's Scam Secrets, started to play over in her mind."
+    ],
+    "category": "macro",
+    "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8085/live/e4df14c0-fe06-11f1-857b-116d6e26972c.jpg",
+    "timestamp": "2026-12-29T03:34:38.296981Z",
+    "news_id": 3656
+  },
+  {
+    "title": "HMRC \"پوشاندن\" هک اطلاعات 8.5 میلیون نفر را رد کرده است",
+    "summary": "HM Revenue & Customs (HMRC) \"پوشاندن\" نقض اطلاعات در سال 2023 را رد کرده است که در آن 8.5 میلیون نفر به سوابق تماس با مشتریان خود توسط هکرها دسترسی داشتند.",
+    "content": [
+      "HM Revenue & Customs (HMRC) \"پوشاندن\" نقض اطلاعات در سال 2023 را رد کرده است که در آن 8.5 میلیون نفر به سوابق تماس با مشتریان خود توسط هکرها دسترسی داشتند.",
+      "آژانس مالیاتی روز جمعه یک توبیخ رسمی توسط کمیسیون اطلاعات (ICO) - تنظیم کننده مستقل حفاظت از داده های کشور - به دلیل نقص های امنیتی که اجازه هک را داده بود، دریافت کرد.",
+      "اما نیازی به HMRC نداشت که اطلاعات آنها - نام، آدرس و زمان تماس - را به مردم بگوید، زیرا \"کم خطر\" تلقی می شد.",
+      "رابرت جنریک، نماینده اصلاح طلب بریتانیا، روز دوشنبه در نامه ای به صدراعظم جان هیلی، این حادثه را \"سرپوش\" خواند. HMRC گفت که این درست نیست و به محض اطلاع ICO هک را به ICO گزارش داد.",
+      "هک 2023 تنها پس از انتشار گزارش ICO در هفته گذشته عمومی شد.",
+      "در این گزارش، کمیسیون اعلام کرد که هکرها به «داده‌های با حساسیت کم» مانند داده‌هایی که قبلاً در مالکیت عمومی بود، از بیش از 8.5 میلیون نفر دسترسی داشتند.",
+      "گفته می‌شود که در یک مورد، داده‌های اضافی از جمله شماره بیمه ملی یک فرد گرفته شده است. بیان نمی کند که آیا به آنها اطلاع داده شده است یا خیر.",
+      "کمیسیون دریافت که \"هیچ مدرکی دال بر آسیب واقعی ناشی از تخلفات وجود ندارد\" و \"هیچ شکایت فردی توسط HMRC یا کمیسیون در رابطه با حادثه دریافت نشده است\"."
+    ],
+    "title_en": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+    "summary_en": "HM Revenue & Customs (HMRC) has denied \"covering up\" a 2023 data breach where 8.5 million people had their customer contact records accessed by hackers.",
+    "content_en": [
+      "HM Revenue & Customs (HMRC) has denied \"covering up\" a 2023 data breach where 8.5 million people had their customer contact records accessed by hackers.",
+      "The tax agency received an official reprimand on Friday by the Information Commission (ICO) - the country's independent data protection regulator - for security failings which allowed the hack.",
+      "But it didn't require HMRC to tell people their information - their names, addresses and time of contact - had been accessed, because it was deemed to be \"low risk\".",
+      "Reform UK MP Robert Jenrick wrote to Chancellor John Healey on Monday, calling the incident a \"cover up\". HMRC said that is not true, and it reported the hack to the ICO as soon as it was aware.",
+      "The 2023 hack only became public after the ICO published its report last week.",
+      "In the report, the commission said hackers accessed \"low-sensitivity data\", such as that already in the public domain, of just over 8.5 million people.",
+      "It said in one individual case additional data was taken - including a person's national insurance number. It does not state if they were notified.",
+      "The commission found \"there is no evidence of actual harm arising from the infringements\" and \"no individual complaints have been received by HMRC or the Commission in relation to the Incident\"."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+    "timestamp": "2026-12-29T03:34:40.288263Z",
+    "news_id": 3655
+  },
+  {
+    "title": "رشد صادرات ژاپن در ماه نوامبر به شدت برآوردها را از دست داده است، واردات بیش از انتظارات است",
+    "summary": "صادرات ژاپن در ماه نوامبر با کندترین سرعت خود از فوریه تا کنون رشد کرد و 11.5 درصد بود و انتظارات بازار را از دست داد، زیرا صادرات به آمریکای شمالی و اروپای غربی کاهش یافت.",
+    "content": [
+      "صادرات ژاپن در ماه نوامبر با کندترین سرعت خود از فوریه تا کنون رشد کرد و 11.5 درصد بود و انتظارات بازار را از دست داد، زیرا صادرات به آمریکای شمالی و اروپای غربی کاهش یافت.",
+      "رشد ماه گذشته به شدت کمتر از میانگین تخمین 15.1 درصدی تحلیلگران نظرسنجی رویترز بود و نسبت به جهش 20.5 درصدی که در اکتبر مشاهده شد کاهش داشت.",
+      "رشد صادرات به آمریکای شمالی از 24 درصد در ماه قبل به 6.8 درصد کاهش یافت، در حالی که صادرات به اروپای غربی در مقایسه با رشد 21.9 درصدی در ماه اکتبر، 2.5 درصد افزایش داشت.",
+      "عملکرد صادرات ژاپن همچنان با محموله های نیمه هادی در پشت رونق هوش مصنوعی تقویت می شود. تراشه‌ها در ماه نوامبر با جهش 47.2 درصدی رشد قوی داشتند.صادرات به چین، بزرگترین شریک تجاری ژاپن، 8.8 درصد افزایش یافت، در حالی که صادرات به ایالات متحده 6.6 درصد افزایش یافت.",
+      "ایزومی دیوالیر، اقتصاددان ارشد ژاپنی در بانک آمریکایی گلوبال ریسرچ، در گفتگو با CNBC \"Squawk Box Asia\"، گفت که علیرغم اینکه رقم سرفصل بیشتر است، حجم صادرات در واقع کاهش یافته است و این بدان معناست که رشد صادرات به دلیل افزایش قیمت بوده است.",
+      "دیوالیر گفت: «یک ریسک پیش رو این است که مثلاً اگر قیمت‌های حافظه درست باشد، می‌تواند در واقع فشار نزولی بر صادرات اسمی ژاپن وارد کند و همچنین تراز تجاری را در زمانی که واردات به دلیل بهبود حجم واردات نفت خام دوباره افزایش می‌یابد، تحت فشار قرار دهد.»",
+      "با توجه به کسری تجاری این کشور، واردات ژاپن 27.5 درصد افزایش یافت، در حالی که رویترز تخمین زده است که رشد 25.7 درصدی داشته باشد. علاوه بر صادرات قوی تراشه ها، این کشور شاهد واردات بیشتر نیمه هادی ها نیز بود که نسبت به سال قبل 58.3 درصد افزایش یافت.",
+      "با این حال، افزایش واردات ژاپن بیشتر به دلیل افزایش قیمت نفت ناشی از جنگ ایران بوده است، به طوری که واردات نفت در نوامبر 84 درصد از نظر ارزش افزایش یافت."
+    ],
+    "title_en": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+    "summary_en": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations, as shipments to North America and Western Europe slowed.",
+    "content_en": [
+      "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations, as shipments to North America and Western Europe slowed.",
+      "The growth last month was sharply lower than Reuters-polled analysts' average estimate of 15.1%, and was down from the 20.5% jump seen in October.",
+      "Exports growth to North America fell to 6.8% from 24% in the prior month, while shipments to Western Europe saw a 2.5% rise compared with the 21.9% growth in October, government data released Wednesday showed.",
+      "Japan's export performance continues to be bolstered by semiconductor shipments on the back of the artificial intelligence boom. Chips posted a strong growth in November, jumping 47.2%.Exports to China, Japan's largest trading partner, rose 8.8%, while those to the U.S. climbed 6.6%.",
+      "Speaking to CNBC's \"Squawk Box Asia,\" Izumi Devalier, chief Japan economist at Bank of America Global Research, said that despite the headline number being higher, export volumes actually decreased, which meant that the export growth was due to price increases.",
+      "\"One risk going ahead is that if memory prices, for example, correct, it could actually put some material downward pressure on Japan's nominal exports and also squeeze the trade balance at a time when imports are actually picking up again because of the recovery in crude oil import volumes,\" Devalier said.",
+      "Weighing on the country's trade deficit, Japan's imports surged 27.5%, against Reuters estimates of a 25.7% growth. Besides robust exports of chips, the country also saw higher imports of semiconductors, rising 58.3% year on year.",
+      "The increase in Japan's imports, however, has mostly been due to higher oil prices owed to the Iran war, with petroleum imports in November surging 84% by value."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/106704024-1600225879475-GettyImages-1227930602_1.jpg?v=1729121246&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:34:44.708371Z",
+    "news_id": 3654
+  },
+  {
+    "title": "اقتصاد به خیابان اصلی لطف زیادی نمی کند",
+    "summary": "اقتصاد ایالات متحده به رشد خود ادامه می دهد، اما اقتصاددانان و سیاست گذاران نگران هستند که بخش بزرگی از این کشور از دست رفته باشد.",
+    "content": [
+      "اقتصاد ایالات متحده به رشد خود ادامه می دهد، اما اقتصاددانان و سیاست گذاران نگران هستند که بخش بزرگی از این کشور از دست رفته باشد.",
+      "سود شرکت ها در حال رونق است و تولید ناخالص ملی ملی با نرخ مناسبی در حال گسترش است. با این حال، بسیاری از کارگران روزمره و مشاغل کوچک می گویند که اخیراً در توسعه اقتصادی کشور احساس نمی کنند.",
+      "از جمله دلایل: رشد دستمزدها مطابق با تورم نبوده است، سهام بی ثبات بوده و بازار املاک و مستغلات در رکود بوده است. و داده‌ها نشان می‌دهد که کارگران ایالات متحده بخش کوچک‌تری از کیک اقتصادی را نسبت به گذشته دریافت می‌کنند.",
+      "کوین وارش، رئیس فدرال رزرو در کنفرانس مطبوعاتی هفته گذشته خود گفت: \"آزمون واقعی سیاست فقط این نیست که آیا در وال استریت کار می کند یا خیر، بلکه این است که آیا برای خیابان اصلی کار می کند.\" ما در فدرال رزرو خواهیم دید.",
+      "نرخ بیکاری در ایالات متحده طی سال گذشته کاهش یافته است و ادعاهای بیکاری اولیه در حدود پایین ترین سطح از اواخر دهه 1960 بوده است. اما حتی افراد دارای شغل نیز احساس فشار می کنند.",
+      "رشد سالانه دستمزدها در بخش خصوصی عمدتاً باعث کاهش تورم شده است زیرا جنگ ایالات متحده با ایران باعث افزایش قیمت انرژی در اوایل امسال شد. این امر باعث شده آمریکایی‌ها قدرت خرید کمتری داشته باشند، بدهی کارت اعتباری را افزایش دهند و انتخاب‌های سختی را در انتخاب محل خرج کنند.",
+      "AAA گفت که انتظار دارد به دنبال افزایش هزینه های بنزین و بلیط هواپیما در نتیجه جنگ، سفرهای آمریکایی در تعطیلات کریسمس و سال نو کمی کمتر شود.",
+      "و از هر چهار آمریکایی که توسط Ipsosin ژوئن نظرسنجی شده بود، یک نفر گفت که به دلیل تغییرات بودجه، اندازه های کوچکتری را خریداری کرده است."
+    ],
+    "title_en": "The economy isn't doing Main Street many favors",
+    "summary_en": "The U.S. economy keeps growing, but economists and policymakers are worried that a big chunk of the country is missing out.",
+    "content_en": [
+      "The U.S. economy keeps growing, but economists and policymakers are worried that a big chunk of the country is missing out.",
+      "Corporate profitsare booming and the nationalgross domestic productis expanding at a healthy rate. Yet many everyday workers and small businesses say they aren't feeling included in the country's economic expansion lately.",
+      "Among the reasons: Wage growth hasn't been keeping up with inflation, stocks have been volatile and the real estate market has been in the doldrums. And data shows U.S. workers are getting a smaller slice of the economic pie than ever before.",
+      "\"The true test of policy isn't just whether it's working on Wall Street, but whether it works for Main Street,\" Federal Reserve ChairmanKevin Warshsaid during his press conference last week. \"We at the Fed will be watching.\"",
+      "The U.S. unemployment rate has fallen over the past year andinitial jobless claimsare around the lowest levels since the late 1960s. But even people with jobs are feeling squeezed.",
+      "Annual wage growth in the private sector hasmostly underperformed inflationsince the U.S. war with Iran sent energy prices spiking early this year. That's left Americans with less purchasing power, increasingcredit card debtand forcingtough choiceson where to spend.",
+      "AAA said it expects slightlyfewer Americansto travel around the Christmas and New Year's holidays following a jump in gas and airfare costs as a result of the war.",
+      "And one out of every four Americans polled byIpsosin June said they've purchased smaller serving sizes due to budgetary changes."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/107091039-1658257939822-gettyimages-121837830-22065948.jpeg?v=1683201780&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:34:49.632764Z",
+    "news_id": 3653
+  },
+  {
+    "title": "قیمت عمده فروشی در ماه نوامبر 0.1 درصد کاهش یافت، اما قیمت اصلی بدون احتساب مواد غذایی و انرژی 0.4 درصد افزایش یافت.",
+    "summary": "بر اساس گزارش دفتر آمار کار در روز سه شنبه، کاهش شدید قیمت بنزین باعث کاهش تورم عمده فروشی در ماه نوامبر شد، اگرچه فشارهای اساسی قیمت ها قوی تر از حد انتظار بود.",
+    "content": [
+      "بر اساس گزارش دفتر آمار کار در روز سه شنبه، کاهش شدید قیمت بنزین باعث کاهش تورم عمده فروشی در ماه نوامبر شد، اگرچه فشارهای اساسی قیمت ها قوی تر از حد انتظار بود.",
+      "شاخص قیمت تولید کننده با 0.1% تعدیل فصلی در ماه کاهش یافت و نرخ سالانه را 5.7% قرار داد. اقتصاددانانی که توسط داوجونز مورد بررسی قرار گرفتند به دنبال کاهش 0.1 درصدی و رشد 6 درصدی نسبت به سال گذشته بودند. این شاخص در ماه اکتبر 0.1% افزایش یافت که از 0.3% گزارش اولیه کاهش یافته بود.",
+      "با این حال، بدون احتساب مواد غذایی و انرژی، PPI اصلی 0.4 درصد افزایش یافت در حالی که پیش بینی 0.2 درصد بود. معیار اصلی دیگری که خدمات تجاری را نیز مستثنی می کند نیز 0.4 درصد افزایش یافت.",
+      "بر اساس گزارش BLS، بیش از 80 درصد کاهش قیمت‌های تولیدکننده ناشی از کاهش 15.6 درصدی شاخص بنزین است.",
+      "با این حال، برخی از این موارد توسط آیتمی که می‌توانست تحت‌تاثیر هوش مصنوعی قرار گیرد جبران شد: قیمت مجموعه‌های مدار چاپی، بردها، ماژول‌ها و مودم‌ها 31.2% افزایش یافت.",
+      "قیمت کالاها به طور کلی 1.4٪ کاهش یافت، در حالی که خدمات 0.5٪ افزایش یافت، که با افزایش 0.8٪ در حاشیه برای خدمات تجاری تقاضای نهایی بالاتر رفت. همچنین بیش از 40 درصد افزایش خدمات مربوط به حاشیه سود سوخت و روانکار بوده که 27.4 درصد جهش داشته است. طی سال گذشته، قیمت کالاهای فرآوری شده 14.1 درصد افزایش یافته است، اگرچه در ماه نوامبر بدون تغییر بوده است.",
+      "آتی بازار سهام پس از این گزارش مثبت شد، در حالی که بازدهی خزانه داری ثابت تا کمی بالاتر بود.",
+      "پس از آنکه بانک مرکزی هفته گذشته نرخ بهره کلیدی خود را یک چهارم درصد افزایش داد، این قرائت ها با ترسیم اقدامات بعدی سیاست پولی بانک مرکزی توسط فدرال رزرو انجام شد. در کنار این افزایش، مقامات به حداقل دو افزایش دیگر در سال 2027 اشاره کردند زیرا به دنبال بازگرداندن تورم به هدف 2 درصدی فدرال رزرو هستند."
+    ],
+    "title_en": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+    "summary_en": "A sharp drop in gasoline prices pushed wholesale inflation lower in November, though underlying price pressures were stronger than expected, according to a Bureau of Labor Statistics report Tuesday.",
+    "content_en": [
+      "A sharp drop in gasoline prices pushed wholesale inflation lower in November, though underlying price pressures were stronger than expected, according to a Bureau of Labor Statistics report Tuesday.",
+      "Theproducer price indexdeclined a seasonally adjusted 0.1% for the month, putting the annual rate at 5.7%. Economists surveyed by Dow Jones had been looking for a drop of 0.1% and a year-over-year gain of 6%. The index rose 0.1% in October, revised down from an initially reported 0.3%.",
+      "However, excluding food and energy, core PPI increased 0.4%, against the forecast for 0.2%. Another core measure that also excludes trade services also rose 0.4%.",
+      "More than 80% of the easing in producer prices came from a 15.6% tumble in the gasoline index, according to the BLS.",
+      "Some of that was offset, though, by an item that could be influenced by theartificial intelligencebuildout: Prices for printed circuit assemblies, boards, modules, and modems soared 31.2%.",
+      "Goods prices overall fell 1.4%, while services increased 0.5%, pushed higher by a 0.8% rise in margins for final demand trade services. Also, more than 40% of the services increase was traced to margins for fuels and lubricants, which jumped 27.4%. Over the past year, processed goods prices have surged 14.1%, though they were unchanged in November.",
+      "Stock market futuresheld positive following the report, while Treasury yields were flat to slightly higher.",
+      "The readings come with theFederal Reserveplotting its next monetary policy moves after the central bank last weekraised its key interest rateby a quarter percentage point. Along with the hike, officials pointed to at least two more increases in 2027 as they seek to bring inflation back to the Fed's 2% goal."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108271207-1772224948785-gettyimages-2263925271-anotherday188758885_us001rot.jpeg?v=1776171767&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:34:51.930025Z",
+    "news_id": 3652
+  },
+  {
+    "title": "گزارش تورم CPI که از نزدیک مشاهده شده است، پنجشنبه منتشر خواهد شد. در اینجا چیزی است که باید انتظار داشت",
+    "summary": "گزارش تورم کلیدی در روز پنجشنبه احتمالا حاوی حداقل کمی خبر خوب است، حتی اگر فدرال رزرو فاصله خوبی با هدف خود در مورد قیمت ها داشته باشد.",
+    "content": [
+      "گزارش تورم کلیدی در روز پنجشنبه احتمالا حاوی حداقل کمی خبر خوب است، حتی اگر فدرال رزرو فاصله خوبی با هدف خود در مورد قیمت ها داشته باشد.",
+      "انتظار می‌رود که نگاه ماهانه اداره آمار کار به شاخص قیمت مصرف‌کننده در ماه نوامبر کاهش 0.1 درصدی را نشان دهد، تا حد زیادی به دلیل کاهش قیمت انرژی، حتی با ادامه افزایش هزینه‌های سایر کالاها.",
+      "اگر اینطور باشد، این اولین قرائت منفی از CPI از ژوئن خواهد بود، زمانی که شاخص 0.6 درصد سقوط کرد، همچنین به دلیل کاهش بنزین و کالاهای مرتبط.",
+      "خبر بد این است که بر اساس اجماع داوجونز، CPI اصلی، که نوسانات اغلب فرار در غذا و انرژی را حذف می کند، پیش بینی می شود که 0.3 درصد افزایش یابد.",
+      "با کنار هم گذاشتن این اعداد، پیش‌بینی می‌شود که این رقم برای تورم اصلی 3.7 درصد و برای هسته اصلی 2.9 درصد باشد که هر دو هنوز فاصله قابل توجهی با هدف 2 درصدی فدرال رزرو دارند.",
+      "با قرائت ترکیبی مورد انتظار، بازارها اجزای CPI را از نزدیک تماشا خواهند کرد. کاهش قیمت انرژی می تواند به کنترل اقلام مرتبط کمک کند، در حالی که تأثیر هوش مصنوعی و تا حدی کمتر، تعرفه ها هنوز نامشخص است.",
+      "این گزارش پس از تصمیم روز چهارشنبه کمیته بازار آزاد فدرال مبنی بر افزایش یک چهارم درصدی نرخ بهره معیار، دومین افزایش از این دست در سال جاری است. این کمیته همچنین نشان داد که شاهد حداقل دو افزایش دیگر در سال 2027 است.",
+      "با این حال، کوین وارش، رئیس فدرال رزرو اشاره کرد که معتقد است بانک مرکزی تا حدودی مشکل تورم را مهار کرده است."
+    ],
+    "title_en": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+    "summary_en": "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.",
+    "content_en": [
+      "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.",
+      "The Bureau of Labor Statistics' monthly look at the consumer price index for November is expected to show a headline decline of 0.1%, thanks in large part to aneasing in energy priceseven as costs for other goods continue to climb.",
+      "If that's the case, it will be thefirst negative readingon the CPI since June, when the index tumbled 0.6%, also due to a slide in gasoline and related goods.",
+      "The bad news is that core CPI, which strips out often-volatile swings in food and energy, is projected to post a 0.3% gain, according to the Dow Jones consensus.",
+      "Putting those numbers together, they are forecast to show an annual headline reading of 3.7% for headline inflation and 2.9% for core — both still a considerable distance from the Fed's 2% target.",
+      "With a mixed reading expected, markets will be watching CPI components closely. Falling energy prices could help keep related items in check, while theimpact of artificial intelligenceand, to a lesser extent, tariffs are still uncertain.",
+      "The report follows Wednesday'sunanimous decisionby the Federal Open Market Committee to raise its benchmark interest rate by a quarter percentage point, the second such hike this year. The committee also indicated that it sees at least two more increases in 2027.",
+      "Still, Fed Chairman Kevin Warsh indicated that he believed the central bank has contained the inflation problem somewhat."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108551000-1796906757782-108551000-1794578001883-gettyimages-2304341925-AFP_D7CL6MQ.jpg?v=1796906765&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:34:53.373944Z",
+    "news_id": 3651
+  },
+  {
+    "title": "در اینجا چیزی است که در بیانیه جدید فدرال رزرو تغییر کرده است",
+    "summary": "این مقایسه بیانیه کمیته بازار آزاد فدرال در روز چهارشنبه با بیانیه ای است که پس از جلسه سیاست گذاری قبلی فدرال رزرو در ماه اکتبر منتشر شد.",
+    "content": [
+      "این مقایسه بیانیه کمیته بازار آزاد فدرال در روز چهارشنبه با بیانیه ای است که پس از جلسه سیاست گذاری قبلی فدرال رزرو در ماه اکتبر منتشر شد.",
+      "متن حذف شده از عبارت اکتبر به رنگ قرمز با خط افقی در وسط است.",
+      "متن جدیدی که از آخرین عبارت اضافه شده است قرمز و زیر آن خط کشیده شده است.",
+      "پوشش زنده CNBC از تصمیم فدرال رزرو برای نرخ بهره را دنبال کنید"
+    ],
+    "title_en": "Here is what changed in the new Fed statement",
+    "summary_en": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued afterthe Fed'sprevious policymaking meeting in October.",
+    "content_en": [
+      "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued afterthe Fed'sprevious policymaking meeting in October.",
+      "Text removed from the October statement is in red with a horizontal line through the middle.",
+      "New text that's been added since the last statement is in red and underlined.",
+      "Follow CNBC's live coverage of the Fed interest rate decision"
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108323471-1781723009958-gettyimages-2282086086-cs019125_9qwjh96p.jpeg?v=1796850024&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:34:55.702110Z",
+    "news_id": 3650
+  },
+  {
+    "title": "نظرسنجی فدرال رزرو: پس از افزایش در ماه دسامبر، نگرانی های تورمی به افزایشی دیگر در بهار اشاره می کند",
+    "summary": "با وجود کاهش قیمت نفت و انتظارات برای کاهش بیشتر، پاسخ دهندگان به CNBC Fed Surveystill شاهد افزایش فدرال رزرو در نشست دسامبر و بار دیگر تا بهار هستند.",
+    "content": [
+      "با وجود کاهش قیمت نفت و انتظارات برای کاهش بیشتر، پاسخ دهندگان به CNBC Fed Surveystill شاهد افزایش فدرال رزرو در نشست دسامبر و بار دیگر تا بهار هستند.",
+      "دلیل: اکثر 29 پاسخ دهندگان، که شامل مدیران صندوق، تحلیلگران و اقتصاددانان می شوند، متقاعد شده اند که مشکل تورمی که کوین وارشاند همکارانش در فدرال رزرو با آن مواجه هستند، گسترده تر از انرژی است.",
+      "جوئل ناروف، رئیس ناروف اکونومیکس، گفت: «اکنون زمان آن فرا رسیده است که چیر وارش نشان دهد که در مورد تورم جدی است. در غیر این صورت مشخص می کند که ما با رئیس جدید آشنا شده ایم و او همان رئیس قبلی است.",
+      "به طور کامل 72 درصد گفتند که تورم نگران کننده است زیرا بیشتر از انرژی است، در حالی که 28 درصد معتقدند که بیشتر انرژی است. در همین حال، 35 درصد می گویند که فدرال رزرو باید برای رسیدن به هدف تورم 2 درصدی، اقتصاد را به زیر پتانسیل کاهش دهد. 14 درصد دیگر معتقدند که اقتصاد باید تا حد بالقوه کند شود، که اکثر اقتصاددانان رشد تولید ناخالص داخلی را حدود 2 درصد می دانند، در حالی که 21 درصد معتقدند که فدرال رزرو اصلا نیازی به کند کردن اقتصاد ندارد.",
+      "اکثریت برای اولین بار بر این باورند که سهام یا نسبتاً قیمت دارند یا کمتر از قیمت.",
+      "· 83 درصد می گویند که انتظار دارند هوش مصنوعی سرمایه گذاری به طور متوسط ​​نیمی از بهره وری را افزایش دهد و اکثر آنها معتقدند که در یک تا دو سال آینده در اقتصاد نمایان خواهد شد.",
+      "· خطر رکود همچنان خاموش است، اما نگرانی در مورد ترکیدن حباب هوش مصنوعی ادامه دارد.",
+      "در مورد چشم انداز افزایش نرخ بهره فدرال رزرو، پاسخ دهندگان به اتفاق آرا در مورد افزایش ۲۵ واحدی نرخ بهره در این هفته و دو سوم از آنها شاهد افزایش بعدی در ژانویه یا مارس هستند. پیش‌بینی می‌شود که به‌طور میانگین، نرخ وجوه در سال 2027 با 4.3 درصد به پایان برسد، که نشان‌دهنده این است که تعداد کمی از آنها شاهد افزایش نرخ‌های بیشتر پس از بهار هستند. و برای سال 2028، پیش‌بینی می‌شود که نرخ وجوه به 3.87 درصد کاهش یابد که نشان‌دهنده کاهش نرخ است که می‌تواند پس از کنترل تورم اعمال شود."
+    ],
+    "title_en": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "summary_en": "Despite a decline in oil prices and expectations that they have further to fall, respondents to theCNBC Fed Surveystill see theFederal Reservehiking at the December meeting and once more by the spring...",
+    "content_en": [
+      "Despite a decline in oil prices and expectations that they have further to fall, respondents to theCNBC Fed Surveystill see theFederal Reservehiking at the December meeting and once more by the spring.",
+      "The reason: Most of the 29 respondents, who include fund managers, analysts and economists, are convinced that theinflation problemfacingKevin Warshand his Fed colleagues is broader than just energy.",
+      "\"This is the time for Chair Warsh to show he is serious about inflation,\" said Joel Naroff, president of Naroff Economics. \"Otherwise, he will make it clear that we have met the new boss and he is the same as the old boss.\"",
+      "Fully 72% said inflation is concerning because it's broader than just energy, while 28% say it's mostly energy. Meanwhile, 35% say the Fed has to slow the economy to below potential to hit its 2% inflation target. A further 14% say the economy needs to be slowed to potential, which most economists place around 2% GDP growth, while 21% believe the Fed does not need to slow the economy at all.",
+      "· A majority for the first time believe stocks are either fairly priced or underpriced.",
+      "· 83% say they expect investment inartificial intelligenceto boost productivity by an average of a half point and most believe it will show up in the economy in the next one to two years.",
+      "· Recessions risk remains muted but there's continued concern about a bursting of the AI bubble.",
+      "On the outlook for Fed rate hikes, respondents are unanimous on a 25 basis point rate rise coming this week and two-thirds see a follow-up increase in either January or March. On average, the funds rate is forecast to finish 2027 at 4.3%, reflecting that few see additional rate hikes beyond the spring. And for 2028, the funds rate is forecast to fall to 3.87%, showing rate cuts that could be enacted once inflation is under control."
+    ],
+    "category": "energy",
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108239055-1786622268565-108239055-1765291336487-gettyimages-2250242669-ah807476.jpg?v=1786622289&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:35:00.094814Z",
+    "news_id": 3649
+  },
+  {
+    "title": "Capital One برای خرید Cars.com حدود 993 میلیون دلار",
+    "summary": "Capital One روز دوشنبه اعلام کرد که با خرید Cars.comin یک معامله تمام نقدی به قیمت 17 دلار به ازای هر سهم یا حدود 993 میلیون دلار موافقت کرده است.",
+    "content": [
+      "Capital One روز دوشنبه اعلام کرد که با خرید Cars.comin یک معامله تمام نقدی به قیمت 17 دلار به ازای هر سهم یا حدود 993 میلیون دلار موافقت کرده است.",
+      "این خرید، مجموعه Capital One Auto را که شامل Auto Navigator، پلتفرمی است که به مشتریانی که به دنبال خرید خودرو هستند و به تخمین وام کمک می‌کند، و Dealer Navigator، ابزاری برای تامین مالی نمایندگی‌های خودرو، خدمات می‌دهد، گسترش می‌دهد.",
+      "ریچارد فیربنک، مدیرعامل کپیتال وان در بیانیه‌ای مطبوعاتی گفت: «در کنار هم قرار دادن دو کسب‌وکار ما فرصت‌های رشد جدیدی ایجاد می‌کند، امتیاز مشتریان و نمایندگی‌های ما را گسترش می‌دهد، روابط با فروشنده را عمیق‌تر می‌کند و ارزش بلندمدت معناداری برای سهامداران ایجاد می‌کند.»",
+      "Cars.com هر ماه به بیش از 24 میلیون نفر که به دنبال خرید یا فروش خودرو با نزدیک به 20000 نمایندگی هستند خدمات می دهد.",
+      "انتظار می رود این معامله در سه ماهه اول سال 2027 بسته شود.",
+      "بر اساس این انتشار، انتظار می رود توبی هارتمن، مدیرعامل Cars.com همچنان در راس بازار آنلاین خودرو باقی بماند.",
+      "سهام Cars.com در روز دوشنبه نزدیک به 32 درصد افزایش یافت و تقریباً به قیمت 17 دلار برای خرید هر سهم رسید."
+    ],
+    "title_en": "Capital One to buy Cars.com for about $993 million",
+    "summary_en": "Capital OneannouncedMonday that it agreed to buyCars.comin an all-cash deal for $17 per share, or about $993 million.",
+    "content_en": [
+      "Capital OneannouncedMonday that it agreed to buyCars.comin an all-cash deal for $17 per share, or about $993 million.",
+      "The acquisition will expand Capital One Auto's portfolio, which includes Auto Navigator, a platform that serves customers looking to buy cars and helps with loan estimates, and Dealer Navigator, a financing tool for car dealerships.",
+      "\"Bringing our two businesses together will generate new growth opportunities, expand our customer and dealer franchises, deepen our dealer relationships, and create meaningful long-term value for shareholders,\" Capital One CEO Richard Fairbank said in a press release.",
+      "Cars.com serves more than 24 million people each month looking to buy or sell cars with nearly 20,000 dealers.",
+      "The deal is expected to close in the first quarter of 2027.",
+      "Cars.com CEO Tobi Hartmann is expected to remain at the helm of the online automotive marketplace, according to the release.",
+      "Shares of Cars.com closed up nearly 32% on Monday to roughly the $17 per share purchase price."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:35:02.496350Z",
+    "news_id": 3648
+  },
+  {
+    "title": "فدرال رزرو در حال بازنگری در نحوه نشان دادن نرخ بهره است. چه چیزی می تواند جایگزین «نقطه نقطه» شود؟",
+    "summary": "یکی از راهنماهای کلیدی فدرال رزرو برای اینکه نرخ بهره به کجا می‌رود می‌تواند در سال آینده تغییرات اساسی داشته باشد – اگر اصلاً بتواند زنده بماند.",
+    "content": [
+      "یکی از راهنماهای کلیدی فدرال رزرو برای اینکه نرخ بهره به کجا می‌رود می‌تواند در سال آینده تغییرات اساسی داشته باشد – اگر اصلاً بتواند زنده بماند.",
+      "\"نقطه نقطه\" بانک مرکزی، شبکه ای از انتظارات مقامات فردی برای مسیر آینده نرخ ها، به طور معمول در وال استریت و فراتر از آن بررسی های میکروسکوپی انجام می دهد. اما تحت نظر کوین وارش، رئیس جدید فدرال رزرو، پیش بینی ها با آینده نامشخصی روبرو هستند.",
+      "وارش به دنبال بازنگری گسترده ای در مورد نحوه ارتباط فدرال رزرو با مردم است و او استدلال کرده است که این طرح می تواند دست سیاست گذاران را ببندد و آنها را در پیش بینی های بلندمدت حبس کند، حتی زمانی که واقعیت روی زمین به سرعت در حال تغییر است.",
+      "از زمان آغاز به کار در ماه مه، وارش از ارائه پیش‌بینی‌ها برای خلاصه پیش‌بینی‌های اقتصادی، مجموعه پیش‌بینی‌های فدرال رزرو که شامل نقاط نرخ بهره و همچنین چشم‌انداز تولید ناخالص داخلی، تورم و نرخ بیکاری است، خودداری کرد.",
+      "طرح نقطه‌ای و SEP گسترده‌تر، بسته به دیدگاهی که شنیده می‌شود، با همه چیز از تغییرات ظریف گرفته تا بازسازی‌های متوسط ​​تا لغو مواجه می‌شوند.",
+      "میشل بومن، رئیس فدرال رزرو، اوایل این هفته گفت: \"من مدت زیادی است که در مورد احساساتم در مورد SEP صحبت می کنم، و فکر می کنم این یک حواس پرتی است.\" صادقانه بگویم، من فکر می کنم که اغلب اطلاعات متناقضی از هر آنچه که رئیس در کنفرانس مطبوعاتی خود درباره تصمیم آن روز صحبت می کند، ارائه می دهد.",
+      "او افزود: \"بنابراین، اگر راهی برای تکامل نقاط یا خلاص شدن از شر آنها وجود داشته باشد، من با آن مخالفت نمی کنم.\"",
+      "با این حال، ریختن نقطه ها پیچیده خواهد بود و سوالات مهمی را در مورد اینکه چه چیزی جای آنها را می گیرد، ایجاد می کند."
+    ],
+    "title_en": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "summary_en": "One of theFederal Reserve'skey guides for where it sees interest rates heading could be in for a major overhaul next year — if it manages to survive at all.",
+    "content_en": [
+      "One of theFederal Reserve'skey guides for where it sees interest rates heading could be in for a major overhaul next year — if it manages to survive at all.",
+      "The central bank's\"dot plot,\"a grid of individual officials' expectations for the future path of rates, routinely draws microscopic examination on Wall Street and beyond. But under new Fed ChairmanKevin Warsh, the projections face an uncertain future.",
+      "Warsh is pursuing a broad rethinking ofhow the Fed communicateswith the public, and he has argued that the plot can tie the hands of policymakers, locking them into long-term forecasts even when the reality on the ground is changing quickly.",
+      "Since taking office in May, Warshhas declined to submitforecasts for the Summary of Economic Projections, the Fed's collection of predictions that includes the interest rate dots as well as outlooks for gross domestic product, inflation and the unemployment rate.",
+      "The dot plot and the broader SEP face everything from subtle tweaks to moderate remakes to abolishment, depending on whose perspective is heard.",
+      "\"I've been on the record for a long time about my feelings about the SEP, and I think it's a distraction,\" Fed Governor Michelle Bowman said earlier this week. \"Frankly, I think it provides oftentimes conflicting information from whatever the chairman is talking about in his press conference about that day's decision.\"",
+      "\"So, if there were a way to evolve the dots or get rid of them completely, I would not object to that,\" she added.",
+      "Dumping the dots, though, would be complicated and raise important questions about what would take their place."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:35:04.005220Z",
+    "news_id": 3647
+  },
+  {
+    "title": "ویلیامز رئیس فدرال رزرو نیویورک می گوید تورم مبتنی بر هوش مصنوعی احتمالاً به نرخ های بهره بالاتر نیاز دارد",
+    "summary": "جان ویلیامز، رئیس فدرال رزرو نیویورک، روز جمعه گفت که هوش مصنوعی تقاضایی را در اقتصاد ایجاد می کند که قیمت ها را بالا می برد و احتمالاً به نرخ های بهره بالاتر نیاز دارد.",
+    "content": [
+      "جان ویلیامز، رئیس فدرال رزرو نیویورک، روز جمعه گفت که هوش مصنوعی تقاضایی را در اقتصاد ایجاد می کند که قیمت ها را بالا می برد و احتمالاً به نرخ های بهره بالاتر نیاز دارد.",
+      "او در جریان حضور در CNBC \"Squawk Box\" گفت: \"ما شاهد یک شوک تقاضای بسیار مهم و پایدارتر از طریق سرمایه گذاری ها و هزینه های مرتبط با هوش مصنوعی هستیم که قیمت های مصرف کننده و تجاری را تا حد زیادی بالا می برد.\" من فکر می‌کنم که این منجر به فشارهای تورمی بیشتر در چند سال آینده خواهد شد.»",
+      "این احساسات، دیدگاه‌های ویلیامز را با برخی از سیاست‌گذاران دیگرش مانند آستن گولزبی، رئیس فدرال رزرو شیکاگو، که پنجشنبه در مصاحبه‌ای با CNBC ابراز احساسات مشابه کرد، مطابقت می‌دهد.",
+      "با این حال، او را در تضاد با کاخ سفید قرار می دهد، که معتقد است شوک های عرضه مانند شوک های ناشی از جنگ ایران و تعرفه ها در حال کاهش است و باید به فدرال رزرو اجازه دهد تا موضع سیاست پولی خود را کاهش دهد.",
+      "کوین هاست، مدیر شورای اقتصاد ملی، پیش از ویلیامز در CNBC، پیشنهاد کرد که اعضای کمیته بازار آزاد فدرال \"ممکن است با فکر کردن در مورد نرخ های بهره \"به نوعی منحنی فیلیپس قدیمی\" بیش از حد دست خود را بازی کنند. منحنی فیلیپس به طور کلی رابطه معکوس بین بیکاری که بسیار پایین بوده و تورم را بیان می کند.",
+      "هاست، که اشاره کرد که نرخ تورم شش ماهه برگرفته از شاخص قیمت مصرف کننده تنها 1.9 درصد است، گفت: «من فکر می کنم رئیس جمهور فکر می کند که چون ما با رشد شوک عرضه مواجه هستیم، باید بتوانیم نرخ ها را کاهش دهیم.»",
+      "مطمئناً، خود ویلیامز گفت که انتظار دارد تورم در سال‌های آینده با توجه به سیاست‌های محدودتر فدرال رزرو و کاهش تأثیر شوک‌های عرضه کاهش یابد.",
+      "اظهارات ویلیامز، که همچنین به عنوان نایب رئیس FOMC فعالیت می کند، کمی بیش از یک هفته پس از آن است که او و همکارانش در کمیته تعیین نرخ به اتفاق آرا به افزایش یک چهارم درصدی نرخ معیار بانک مرکزی رای دادند که دومین اقدام از سپتامبر تاکنون است."
+    ],
+    "title_en": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "summary_en": "New YorkFederal ReservePresident John Williams said Friday thatartificial intelligenceis creating demand in the economy that is driving up prices and likely will requirehigher interest rates.",
+    "content_en": [
+      "New YorkFederal ReservePresident John Williams said Friday thatartificial intelligenceis creating demand in the economy that is driving up prices and likely will requirehigher interest rates.",
+      "\"We're seeing a pretty significant and more persistent demand shock through the AI-related investments and spending, which is pushing up consumer and business prices quite a bit,\" he said during an appearance on CNBC's \"Squawk Box.\" \"I think that's going to lead to more inflationary pressures over the next couple of years.\"",
+      "That sentiment puts Williams' views in line with some of his fellow policymakers such asChicago Fed President Austan Goolsbee, who expressed similar sentiments in a CNBC interview Thursday.",
+      "However, it puts him at odds with the White House, which believes that supply shocks such as those from the Iran war and tariffs are waning and should allow the Fed to relax its monetary policy stance.",
+      "National Economic Council Director Kevin Hassett, preceding Williams on CNBC, suggested that Federal Open Market Committee members \"might be overplaying their hand\" by thinking about interest rates \"in an old-fashioned Phillips curve kind of way.\" The Phillips curve generally asserts an inverse relationship between unemployment, which has been very low, and inflation.",
+      "\"I think that the president thinks that because we're having supply-shock growth, that we ought to be able to cut rates,\" said Hassett, who noted that the six-month rate of inflation derived from theconsumer price indexis just 1.9%, though the full-year rate was 3.7% in November.",
+      "To be sure, Williams himself said he expects inflation to cool in the years ahead, given more restrictive Fed policy and the waning impact of supply shocks.",
+      "The remarks by Williams, who also serves as vice chair of the FOMC, come a little more than a week after he and his colleagues on the rate-setting committee voted unanimously toraise the central bank's benchmark rateby a quarter percentage point, the second such move since September."
+    ],
+    "category": "macro",
+    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:35:07.203403Z",
+    "news_id": 3646
+  },
+  {
+    "title": "بانکداران جی‌پی مورگان برای ثروتمندان فوق‌العاده در حال دریافت ارتش کوچکی از عوامل هوش مصنوعی هستند",
+    "summary": "CNBC دریافته است که JPMorgan Chaseis یک پلتفرم هوش مصنوعی جدید راه اندازی می کند که به هر یک از نزدیک به 11000 مشاور مدیریت ثروت خود بیش از 25 نماینده تخصصی را برای افزایش بهره وری نیروی کار خود می ده...",
+    "content": [
+      "CNBC دریافته است که JPMorgan Chaseis یک پلتفرم هوش مصنوعی جدید راه اندازی می کند که به هر یک از نزدیک به 11000 مشاور مدیریت ثروت خود بیش از 25 نماینده تخصصی را برای افزایش بهره وری نیروی کار خود می دهد.",
+      "به گفته مو خلیفه، رئیس هوش مصنوعی و نوآوری در بانک خصوصی J.P. Morgan، این نمایندگان به مشاوران در بیشتر جنبه های مدیریت ثروت، از کمک به وام یا خطوط اعتباری گرفته تا تجزیه و تحلیل پورتفولیو، مدیریت اعتماد و استراتژی های مالیاتی کمک خواهند کرد.",
+      "خلیفه به CNBC گفت: «این یک ابزار برای کاربران به نظر می رسد، اما در پشت آن، بیش از 25 عامل وجود دارد که هر کدام دارای قابلیت های خاص خود هستند.",
+      "این راه‌اندازی نگاهی اجمالی به دیدگاه گسترده‌تر جیمی دیمون، مدیرعامل JPMorgan برای کارمندان دارد تا دستیاران هوش مصنوعی شخصی‌سازی شده‌ای داشته باشند که به آنها کمک می‌کند روزهای کاری خود را طی کنند. انتظار می رود این ابزار با انجام وظایف وقت گیر به مشاوران زمان بیشتری برای تمرکز بر مشتریان و رشد کتاب کسب و کار خود بدهد.",
+      "JPMorgan دارای 10893 مشاور در سراسر بانک خصوصی خود است که به افراد و خانواده‌های با ارزش خالص بالا و فوق‌العاده بالا و عملیات مدیریت دارایی درون شعبه خود خدمات می‌دهد. بر اساس نتایج سه ماهه سوم شرکت، این کسب‌وکارها روی هم بر دارایی‌های مشتری 5.01 تریلیون دلاری تا سپتامبر نظارت داشتند که 15 درصد بیشتر از سال قبل است.",
+      "خلیفه گفت که در قلب سیستم جدید یک هماهنگ‌کننده مبتنی بر هوش مصنوعی قرار دارد که تعیین می‌کند از کدام عوامل و مدل‌ها برای یک کار خاص استفاده کند، از جمله مدل‌های مرزی برای مشکلات پیچیده یا نسخه‌های سبک‌تر برای موارد ساده.",
+      "آنچه این پلتفرم - آخرین نسخه سیستمی که در سال 2023 در JPMorgan به عنوان یک چت بات ساده آغاز شد - از تکرارهای قبلی متفاوت می کند این است که به گفته این شرکت، طراحی آن به گونه ای است که چگونه بهترین بانکداران و سرمایه گذاران JPMorgan مشکلات را از بین می برند.",
+      "خلیفه گفت: «ما در تلاش هستیم تا هر مشاوری مانند بهترین مشاوران ما عمل کند. با این کار، لازم نیست در کنار یک بانکدار باتجربه در نیویورک بنشینید تا بتوانید به دانش آنها، که همیشه روش قدیمی انجام کارها بود، دسترسی پیدا کنید."
+    ],
+    "title_en": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "summary_en": "JPMorgan Chaseis rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its wor...",
+    "content_en": [
+      "JPMorgan Chaseis rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned.",
+      "The agents will assist advisors with most aspects of wealth management, from helping underwrite loans or credit lines to portfolio analysis, trust administration and tax strategies, according toMo Khalifa, head of AI and innovation at J.P. Morgan Private Bank.",
+      "\"It appears as one tool for users, but behind it, it's more than 25 agents, each with its own capabilities,\" Khalifa told CNBC.",
+      "The launch offers a glimpse into JPMorgan CEOJamie Dimon'sbroader vision for employeesto have personalized AI assistants that help them navigate their workdays. By taking on time-consuming tasks, the tools are expected to give advisors more time to focus on clients and growing their book of business.",
+      "JPMorgan has 10,893 advisors across its private bank, which caters to high- and ultra-high-net-worth individuals and families, and its in-branch wealth management operation. Together, the businesses oversaw$5.01 trillionin client assets as of September, 15% more than a year earlier, according to the company's third-quarter results.",
+      "At the heart of the new system is an AI-powered coordinator that determines which agents and models to use for a given task, including frontier models for complex problems or lighter-weight versions for straightforward ones, Khalifa said.",
+      "What makes this platform — the latest version of a system that began at JPMorgan in 2023 as a simple chatbot — different from previous iterations is that it was designed to mimic how JPMorgan's best bankers and investors break down problems, according to the company.",
+      "\"We're trying to make every advisor operate like our best advisors,\" Khalifa said. \"With this, you don't need to sit next to an experienced banker in New York to be able to access their knowledge, which was always the old way of doing things.\""
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/106875153-1619623289180-jpm.PNG?v=1619623342&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:35:09.934525Z",
+    "news_id": 3645
+  },
+  {
+    "title": "شرکت‌های جدید امنیت سایبری ممکن است در نبرد با حملات سایبری مبتنی بر هوش مصنوعی برتری پیدا کنند. در اینجا دلیل آن است",
+    "summary": "شرکت‌های جدید امنیت سایبری ممکن است در مبارزه با حملات مبتنی بر هوش مصنوعی به برتری دست یابند.",
+    "content": [
+      "شرکت‌های جدید امنیت سایبری ممکن است در مبارزه با حملات مبتنی بر هوش مصنوعی به برتری دست یابند.",
+      "به گفته ذوالفقار رمضان، مدیر ارشد رمزنگاری Threat Point، شرکت‌های کوچکتر در حال توسعه راه‌حل‌هایی برای جلوگیری از نقض‌هایی هستند که به جای زیرساخت‌ها، نرم‌افزارهای حیاتی تجاری را هدف قرار می‌دهند، که تمرکز نام‌های بزرگی مانند CrowdStrike و Palo Alto Networks است.",
+      "رمضان روز دوشنبه به CNBC \"ETF Edge\" گفت: \"زمانی که من در این فضا نه چندان دور شروع کردم... نه پالو آلتو و نه CrowdStrike وجود نداشتند. اکنون آنها گوریل های 8000 پوندی در فضا هستند.\" \"ما CrowdStrikes جدید، Palo Altos جدید را خواهیم دید.\"",
+      "رمضان بیش از 20 سال تجربه در فضای امنیت سایبری دارد - به عنوان مدیر ارشد فناوری در چندین شرکت از جمله امنیت RSA.",
+      "وی به تخصص شرکت های کوچکتر در شناسایی و ارائه راه حل در برابر آسیب پذیری های نوظهور در رمزنگاری و برنامه های تجاری اشاره کرد.",
+      "رمضان گفت: «با تکثیر فناوری، جهانی را شاهد خواهیم بود که در آن این مناطق خاص به مشکلات امنیتی مهم‌تر تبدیل می‌شوند. \"ما شاهد نوشتن کدهای بیشتری هستیم. بسیاری از این کدها در برابر حملات گسترده آسیب پذیر هستند، و هدف این است: آیا می توانید شروع کنید به شناسایی جایی که این حملات می توانند رخ دهند [و] جلوتر از منحنی شوید؟\"",
+      "به گفته رمضان، تقاضا برای درمان‌های سایبری جدید برای کسب‌وکارها در هر صنعتی که ردپای دیجیتالی دارند، موضوعی مهم است.",
+      "او گفت: «این دیگر فقط یک مشکل فنی نیست، بلکه واقعاً یک مشکل تجاری است. ما مشاهده کرده‌ایم که به‌ویژه در 24 تا 36 ماه گذشته که این نقض‌ها... منجر به تأثیرات مالی قابل توجهی بر سازمان‌ها شده است.»"
+    ],
+    "title_en": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "summary_en": "Up-and-coming cybersecurity companies may gain an edge fighting artificial intelligence-driven attacks.",
+    "content_en": [
+      "Up-and-coming cybersecurity companies may gain an edge fighting artificial intelligence-driven attacks.",
+      "According to Threat Point Chief Cryptography Officer Zulfikar Ramzan, smaller companies are developing solutions to prevent breaches that target business-critical software instead of just infrastructure, which is a focus of big names such as CrowdStrike and Palo Alto Networks.",
+      "\"When I started in this space not that long ago … neither Palo Alto nor CrowdStrike existed. Now they're the 8,000-pound gorillas in the space,\" Ramzan told CNBC's \"ETF Edge\" on Monday. \"We're going to see the new CrowdStrikes, the new Palo Altos come up down the line.\"",
+      "Ramzan has more than 20 years of experience in the cybersecurity space — serving as chief technology officer at several firms includingRSA Security.",
+      "He pointed to smaller companies' expertise in detecting and providing solutions against emerging vulnerabilities in cryptography and business applications.",
+      "\"As technology proliferates, we'll see a world in which those niche areas become the more prominent critical security problems,\" Ramzan said. \"We're seeing more and more code being written. A lot of that code is vulnerable to a whole panoply of attacks, and the goal becomes: Can you start to identify where those attacks can occur [and] get ahead of the curve?\"",
+      "The demand for new cyber remedies is a top-of-mind issue for businesses in every industry with a digital footprint, according to Ramzan.",
+      "\"It's no longer just a technical problem, it's truly a business problem,\" he said. \"We've seen that especially in the last 24 to 36 months where these breaches … have led to significant financial impact on organizations.\""
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108374084-1791384600910-gettyimages-2084953035-2024-3-144.jpeg?v=1791384615&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:35:13.064587Z",
+    "news_id": 3644
+  },
+  {
+    "title": "رکورد زیان دهی بانک ها، بخش را وارد بازار نزولی کرد. دو نگرانی عمده این صنعت را درگیر کرده است",
+    "summary": "سقوط بخش بانکی به بازار نزولی نگرانی‌ها را در مورد سلامت بازار صعودی افزایش داده است، زیرا سهام در پایان سال به افت خود ادامه می‌دهد.",
+    "content": [
+      "سقوط بخش بانکی به بازار نزولی نگرانی‌ها را در مورد سلامت بازار صعودی افزایش داده است، زیرا سهام در پایان سال به افت خود ادامه می‌دهد.",
+      "سه‌شنبه دوازدهمین جلسه متوالی زیان ده ETF بانک SPDR S&P (KBE) را رقم زد، که در آن دوره برای بدترین دوره 12 روزه خود که به آوریل 2025 بازمی‌گردد، 13 درصد کاهش یافت - زمانی که بازار با خبر تعرفه‌های به اصطلاح روز آزادی رئیس جمهور دونالد ترامپ سقوط کرد. همچنین در بدترین ماه خود که به مارس 2023 باز می گردد، در طول بحران بانکی منطقه ای، سرعت دارد. ETF بانکداری منطقه ای ایالت استریت SPDR S&P (KRE) به خودی خود 12 جلسه متوالی افت کرده است.",
+      "سهام بانک‌ها از زمان انتخابات میان‌دوره‌ای در ماه گذشته در ایالات متحده سقوط کرده است. اما نزول آنها به بازار نزولی - کاهش 20 درصدی یا بیشتر از اوج اخیر - در حالی اتفاق می‌افتد که این گروه در برابر یک یا دو ضربه منحنی بازدهی صاف و افزایش خطرات امنیت سایبری قرار می‌گیرد.",
+      "در یادداشت چهارشنبه ریچ پریوروتسکی گلدمن ساکس آمده است: \"منحنی‌های بسیار صاف و همزمان نگرانی‌های سایبری در پس‌زمینه حباب می‌کنند. هرچه شرکت کوچک‌تر باشد، مشکل بزرگ‌تر است. هرچه بانک کوچک‌تر باشد، نگرانی بزرگ‌تر است.\" تا زمانی که مردم در پذیرش ریسک ساختاری راحت نباشند، دیدن این معکوس موضوعی دشوار است.",
+      "یک منحنی بازده صاف - که در آن شکاف بین بازدهی 2 ساله و 10 ساله کاهش می یابد - به هزینه های تامین مالی بانک ها و درآمد خالص بهره آنها آسیب می رساند. به عبارت دیگر، همزمان با چالش‌برانگیزتر شدن تامین مالی وام‌های بلندمدت، بانک‌ها برای حفظ سپرده‌های مشتریان مجبور به پرداخت سود بیشتر خواهند بود.",
+      "همچنین سرمایه گذاران را به دلیل دیگری ترسانده است. از نظر تاریخی، اگر منحنی بازده تا حدی صاف شود که 2s و 10s معکوس شوند، نشان دهنده رکود اقتصادی است - اما این سیگنال معروف است که آخرین باری که منحنی بازده در سال 2022 معکوس شد، کار نکرد. در آن زمان، ترس از فرود سخت برای اقتصاد جای خود را به هوش مصنوعی منتشر کرد.",
+      "با این حال، پیش‌بینی فدرال رزرو برای دست‌کم دو افزایش ربع‌ای دیگر در سال 2027، بسیاری از معامله‌گران را نگران کرده است که بانک مرکزی حاضر است رشد اقتصادی را قربانی کند تا تورم را کاهش دهد، تورمی که اکنون بیش از پنج سال است که بالاتر از هدف 2 درصدی فدرال رزرو باقی مانده است.",
+      "\"این سیگنال، وارونگی منحنی بازده، در این چرخه برای پیش‌بینی مواردی مانند رکود، و غیره و غیره کار نکرده است. و من انتظار ندارم که ناگهان دوباره شروع به کار کند. اما قطعاً این چیزی است که سرمایه‌گذاران به آن نیاز دارند."
+    ],
+    "title_en": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "summary_en": "The bank sector's plunge into a bear market is raising concerns about the health of the bull market, as stocks continue their stumble into year-end.",
+    "content_en": [
+      "The bank sector's plunge into a bear market is raising concerns about the health of the bull market, as stocks continue their stumble into year-end.",
+      "Tuesday marked a record 12th consecutive losing session for theSPDR S&P Bank ETF (KBE), which fell 13% over that period for its worst 12-day stretch going back to April 2025 — which was when the market plunged on news of PresidentDonald Trump's so-called liberation day tariffs. It's also on pace for its worst month going back to March 2023, during the regional banking crisis. TheState Street SPDR S&P Regional Banking ETF (KRE)itself is down a record 12 straight sessions.",
+      "Bank stocks have taken a thrashing since the U.S. midterm election last month. But their descent into a bear market — a fall of 20% or more from a recent peak — comes as the group faces off against the one-two punch of a flattening yield curve and rising cybersecurity risks.",
+      "\"Very flat curves and simultaneously the cyber concerns bubbling away in the background. The smaller the corporate, the bigger the problem. The smaller the bank, the bigger the concern,\" read a Wednesday note from Goldman Sachs' Rich Privorotsky. \"Hard to see that thematic reversing until people get comfortable underwriting the structural risk.\"",
+      "A flattening yield curve — wherein the gap between the 2-year and 10-year yields narrows — hurts funding costs for banks and their net interest income. In other words, banks will have to start paying more interest upfront to keep customer deposits at the same time that funding longer-term loans becomes more challenging.",
+      "It's also spooking investors for another reason. Historically, if the yield curve flattens to the point that the 2s and the 10s invert, it has signaled a recession — but that signal famously did not work the last time the yield curve inverted in 2022. Back then, fears of a hard landing for the economy instead gave way to artificial intelligence exuberance, following the release of ChatGPT in November of that year.",
+      "Yet the Federal Reserve's projection of at least two more quarter-point hikes in 2027 has many traders fearful that the central bank is willing to sacrifice economic growth to tamp down inflation, which has now stayed above the Fed's 2% target for more than five years.",
+      "\"That signal, a yield curve inversion, has not worked in this cycle to predict things like recessions, and so on and so forth. And I don't expect it to suddenly start working again. But it's definitely something that investors need to watch,\" Liz Thomas, chief market strategist at SoFi, said earlier this month."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108571020-1797457475395-108571020-17973516232026-12-15t161341z_1453464073_rc2d8paiarh0_rtrmadp_0_usa-stocks.jpeg?v=1797457496&w=1920&h=1080",
+    "timestamp": "2026-12-29T03:35:14.880564Z",
+    "news_id": 3643
+  },
+  {
+    "title": "ما می ترسیم که 401 (k) ما تمام شود - پس چرا چک های حقوق خود را بی نهایت در نظر می گیریم؟",
+    "summary": "\"زندگی با انبوهی از پول بسیار ساده تر از این است که فکر کنید آیا حتی آن انبوه پول را به دست خواهید آورد.\"",
+    "content": [
+      "\"زندگی با انبوهی از پول بسیار ساده تر از این است که فکر کنید آیا حتی آن انبوه پول را به دست خواهید آورد.\""
+    ],
+    "title_en": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+    "summary_en": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+    "content_en": [
+      "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”"
+    ],
+    "category": "forex_gold",
+    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-88436405",
+    "timestamp": "2026-12-29T03:35:16.001934Z",
+    "news_id": 3642
+  },
+  {
+    "title": "در این فصل تعطیلات با این مبتکرهای مکالمه در مورد هوش مصنوعی، ثروت و موارد دیگر، هوشمند به نظر برسید",
+    "summary": "نگران سکوت ناخوشایند هستید؟ با بهترین های MarketWatch صحبت کنید.",
+    "content": [
+      "نگران سکوت ناخوشایند هستید؟ با بهترین های MarketWatch صحبت کنید."
+    ],
+    "title_en": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+    "summary_en": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+    "content_en": [
+      "Worried about awkward silence? Make small talk with the best of MarketWatch."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-14624165",
+    "timestamp": "2026-12-29T03:35:17.631396Z",
+    "news_id": 3641
+  },
+  {
+    "title": "ترامپ فدرال رزرو را بزرگترین دشمن آمریکا می خواند. در اینجا دلیل است - و چرا او نمی تواند افزایش نرخ را متوقف کند.",
+    "summary": "دونالد ترامپ، رئیس جمهور آمریکا می گوید بزرگترین خطر برای ایالات متحده، فدرال رزرو است. اما آیا کسی گوش می دهد؟ وال استریت حملات رئیس جمهور را بررسی کرده است و دموکرات ها متعهد شده اند که از هرگونه اق...",
+    "content": [
+      "دونالد ترامپ، رئیس جمهور آمریکا می گوید بزرگترین خطر برای ایالات متحده، فدرال رزرو است. اما آیا کسی گوش می دهد؟ وال استریت حملات رئیس جمهور را بررسی کرده است و دموکرات ها متعهد شده اند که از هرگونه اقدام ترامپ برای اعمال نفوذ جلوگیری کنند."
+    ],
+    "title_en": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+    "summary_en": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Tru...",
+    "content_en": [
+      "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence."
+    ],
+    "category": "forex_gold",
+    "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-02068231",
+    "timestamp": "2026-12-29T03:35:19.044218Z",
+    "news_id": 3640
+  },
+  {
     "title": "چرا اعمال کنترل‌های جدید تراشه‌های ایالات متحده غیرممکن است",
     "summary": "کشورهای سراسر جهان طرح های ایالات متحده برای محدود کردن بیشتر فروش قوی ترین تراشه های هوش مصنوعی در خارج از کشور را محکوم کرده اند.",
     "content": [
@@ -1717,600 +2316,5 @@
     "image": "https://image.cnbcfm.com/api/v1/image/108567901-1796864116241-gettyimages-2196646150-deepseekchatgpt-4.jpeg?v=1796864136&w=1920&h=1080",
     "timestamp": "2026-12-28T01:34:19.632064Z",
     "news_id": 3581
-  },
-  {
-    "title": "در حالی که فدرال رزرو به افزایش بیشتر نرخ بهره در آینده اشاره می کند، گاندلاخ دابل لاین درباره «نشانه های کلاسیک وخامت اعتبار» هشدار می دهد.",
-    "summary": "جفری گانلاچ، مدیرعامل DoubleLine، در پی افزایش نرخ بهره فدرال رزرو در روز چهارشنبه نسبت به \"نشانه های کلاسیک زوال اعتبار\" هشدار داد.",
-    "content": [
-      "جفری گانلاچ، مدیرعامل DoubleLine، در پی افزایش نرخ بهره فدرال رزرو در روز چهارشنبه نسبت به \"نشانه های کلاسیک زوال اعتبار\" هشدار داد.",
-      "او در مصاحبه ای با CNBC در روز چهارشنبه گفت: گوندلاچ متوجه \"گسترش قابل توجه\" در گسترش وام های بانکی شد که بیش از 1000 واحد پایه رشد می کند. این نگران کننده است، زیرا بسیاری از این وام ها در چند سال آینده سررسید می شوند.",
-      "به گفته گوندلاچ، \"سرمایه این وام ها به قدری زیاد است که افزایش قابل توجهی در فقدان قابلیت بازپرداخت وجود خواهد داشت.\"",
-      "اظهارات گانلاچ پس از آن بیان می شود که فدرال رزرو در نشست نهایی خود در سال 2026، نرخ بهره معیار خود را یک چهارم درصد افزایش داد، که گانلاچ آن را «یکی از جنگ طلبانه ترین جلساتی که می توانم در زمان های اخیر به خاطر دارم» نامید.",
-      "این دومین افزایش چنین افزایشی در سال 2026 بود. بانک مرکزی همچنین در پیش بینی خود اعلام کرد که سال آینده دو بار دیگر افزایش خواهد یافت.",
-      "گوندلاچ هنگام نگاه کردن به مناطقی برای محافظت در برابر آشفتگی احتمالی، به طلا اشاره کرد. وی خاطرنشان کرد که حدود 9 درصد از پرتفوی خود را در فلزات گرانبها در اختیار دارد زیرا نرخ‌های بالاتر، همراه با نحوه مدیریت کسری بودجه دولت آمریکا، او را نگران کاهش شدید دارایی‌های ریسکی می‌کند.",
-      "مدیرعامل DoubleLine همچنین از Equal Weight S&P 500 به عنوان زمینه ای برای سرمایه گذاری یاد کرد.",
-      "در واقع، S&P 500 Invesco Equal Weight ETF (RSP) دقیقاً پایین تر از خط ثابت در روز چهارشنبه معامله شد، در حالی که S&P 500 دارای وزن ارزش بازار بیش از 0.4 درصد کاهش یافت."
-    ],
-    "title_en": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-    "summary_en": "Jeffrey Gundlach, CEO of DoubleLine, warned of \"classic signs of credit deterioration,\" following the Federal Reserve's rate hike Wednesday.",
-    "content_en": [
-      "Jeffrey Gundlach, CEO of DoubleLine, warned of \"classic signs of credit deterioration,\" following the Federal Reserve's rate hike Wednesday.",
-      "Gundlach noticed a \"remarkable widening\" in the spread of bank loans, which is growing well over 1,000 basis points, he said in an interview with CNBC's \"Closing Bell\" on Wednesday. That's troubling, since lots of these loans are maturing in the next couple of years.",
-      "\"The spread on these loans are so high that there is going to be significant increase in the lack of refinancibality,\" according to Gundlach.",
-      "Gundlach's comments come after the Federal Reserveraised its benchmark interest rateby a quarter percentage point at its final meeting of 2026, which Gundlach called \"one of the most hawkish meetings I can remember in recent times.\"",
-      "This was the second such hike in 2026. The central bank also signaled it would hike two more times next year in its forecast.",
-      "When looking at areas to safeguard against potential turmoil, Gundlach pointed to gold. He noted that he has about 9% of his portfolio in the precious metal as higher rates, coupled with the way the U.S. is managing its government deficit, make him worried about a steep downturn in risk assets.",
-      "The DoubleLine CEO also called out the Equal Weight S&P 500 as an area to invest.",
-      "Indeed, the Invesco S&P 500 Equal Weight ETF (RSP) traded just below the flatline on Wednesday, while the market cap-weighted S&P 500 shed more than 0.4%."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108342041-1785356381074-gettyimages-2219071094-BLOOMBERG_CREDIT.jpeg?v=1796854942&w=1920&h=1080",
-    "timestamp": "2026-12-28T01:34:23.024766Z",
-    "news_id": 3580
-  },
-  {
-    "title": "جیمی دیمون و دیوید سولومون برای شرکت در نشست امنیتی هوش مصنوعی کاخ سفید",
-    "summary": "به گفته یک مقام دولت ایالات متحده، جیمی دیمون و مدیر عامل گلدمن ساکس، دیوید سولومون، مدیرعامل جی‌پی مورگان چیس، از جمله مدیرانی هستند که قرار است روز چهارشنبه در میزگرد کاخ سفید درباره هوش مصنوعی و ام...",
-    "content": [
-      "به گفته یک مقام دولت ایالات متحده، جیمی دیمون و مدیر عامل گلدمن ساکس، دیوید سولومون، مدیرعامل جی‌پی مورگان چیس، از جمله مدیرانی هستند که قرار است روز چهارشنبه در میزگرد کاخ سفید درباره هوش مصنوعی و امنیت زیرساخت‌های حیاتی شرکت کنند.",
-      "این مقام گفت که این نشست به منظور تعمیق هماهنگی بین دولت و رهبران بخش خصوصی مسئول زیرساخت های حیاتی و همچنین شناسایی راه هایی برای تقویت حفاظت از سیستم های ضروری ایالات متحده است.",
-      "این مقام که خواست نامش فاش نشود، گفت که این دیدار هفته هاست برنامه ریزی شده است زیرا جزئیات هنوز به طور رسمی اعلام نشده است.",
-      "این میزگرد توسط کارگروه فوق اطلاعاتی رئیس جمهور دونالد ترامپ و به ریاست مشترک مدیر اطلاعات ملی جی کلیتون و مدیر دفتر مدیریت پرسنل اسکات کوپور برگزار می شود. معاون رئیس جمهور J.D. انتظار می رود ونسیس نیز در این مراسم شرکت کند.",
-      "دیمون و سولومون قرار است به آرویند کریشنا، مدیرعامل فدرال اکسپرس، راج سوبرامانیام، مدیر عامل پرولوگیس، دن لتر، مدیرعامل شرکت جنوبی، کریس ووماک، مدیر عامل گروه خدمات آب کالیفرنیا، مارتین کروپلنیکی، مدیرعامل شرکت ایستمن شیمی، مارک کوستا، بپیوندند.",
-      "همچنین انتظار می‌رود بن فلاتگارد، رئیس اتحاد زیرساخت‌های حیاتی، و ربکا رومرو رینی، رئیس و مدیر عامل انجمن بانکداران مستقل آمریکا در این مراسم شرکت کنند.",
-      "جاش گیلبرت، تحلیلگر بازار در eToro می‌گوید: «من تعجب می‌کنم اگر یک روز بعدازظهر در کاخ سفید قوانین سختی وضع شود، هرچند اشتراک‌گذاری تهدیدات نزدیک‌تر و تلاش برای ارتقای سریع رمزگذاری محتمل به نظر می‌رسد.",
-      "چارو چانانا، استراتژیست ارشد سرمایه گذاری ساکسو، گفت: مشارکت مدیران بانکی، خدماتی و لجستیکی نشان می دهد که آسیب پذیری های مرتبط با هوش مصنوعی به طور فزاینده ای به عنوان یک خطر برای اقتصاد بزرگتر دیده می شود. او گفت که مقیاس و فوریت تهدیدها می‌تواند شرکت‌ها را وادار کند تا بودجه‌های فناوری خود را بیشتر به سمت امنیت سایبری سوق دهند."
-    ],
-    "title_en": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-    "summary_en": "JPMorgan ChaseCEOJamie DimonandGoldman SachsCEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday, acc...",
-    "content_en": [
-      "JPMorgan ChaseCEOJamie DimonandGoldman SachsCEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday, according to a U.S. administration official.",
-      "The meeting is intended to deepen coordination between the government and private-sector leaders responsible for critical infrastructure, as well as to identify ways to strengthen protections for essential U.S. systems, the official said.",
-      "The meeting has been planned for weeks, said the official, who asked not to be named as the details had not yet been formally announced.",
-      "The roundtable will be convened by PresidentDonald Trump's Super Intelligence Task Force and co-chaired by Director of National IntelligenceJay Claytonand Office of Personnel Management Director Scott Kupor. Vice PresidentJ.D. Vanceis also expected to attend.",
-      "Dimon and Solomon are set to joinIBMCEO Arvind Krishna,FedExCEO Raj Subramaniam,PrologisCEO Dan Letter, Southern Company CEO Chris Womack, California Water Service Group CEO Martin Kropelnicki andEastman ChemicalCEO Mark Costa.",
-      "Also expected to attend are Ben Flatgard, chairman of the Alliance for Critical Infrastructure, and Rebeca Romero Rainey, president and CEO of the Independent Community Bankers of America.",
-      "\"I'd be surprised if one afternoon at the White House produced hard rules, though closer threat-sharing and a push to fast-track encryption upgrades look likely,\" said Josh Gilbert, a market analyst at eToro.",
-      "The participation of executives from banking, utilities and logistics suggests that AI-related vulnerabilities are increasingly seen as a risk to the broader economy, said Charu Chanana, Saxo's chief investment strategist. She said the scale and urgency of the threats could push companies to shift more of their technology budgets toward cybersecurity."
-    ],
-    "category": "trade",
-    "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108334926-1784066470289-Solomon_Dimon2.jpg?v=1784066486&w=1920&h=1080",
-    "timestamp": "2026-12-28T01:34:26.467160Z",
-    "news_id": 3579
-  },
-  {
-    "title": "«از دستپاچگی خسته شدم»: خرید یک SUV می تواند «قفل نرخ» من را بشکند و بیمه 1700 دلاری من را دو برابر کند. چه کاری می توانم انجام دهم؟",
-    "summary": "ما چند سالی است که با یک شرکت بزرگ بیمه اتومبیل تحت قفل نرخ بوده ایم.»",
-    "content": [
-      "ما چند سالی است که با یک شرکت بزرگ بیمه اتومبیل تحت قفل نرخ بوده ایم.»"
-    ],
-    "title_en": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-    "summary_en": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-    "content_en": [
-      "“We have been under a rate lock with a major car-insurance company for a couple of years.”"
-    ],
-    "category": "forex_gold",
-    "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-56326553",
-    "timestamp": "2026-12-28T01:34:28.082314Z",
-    "news_id": 3578
-  },
-  {
-    "title": "آماده بازنشستگی هستید؟ به این 5 سوال پاسخ دهید تا مطمئن شوید که زندگی شما بعد از کار شاد است.",
-    "summary": "برای چندین دهه، چک حقوق شما را از رختخواب بیرون می آورد. حالا شما نیاز به یک دلیل جدید دارید.",
-    "content": [
-      "برای چندین دهه، چک حقوق شما را از رختخواب بیرون می آورد. حالا شما نیاز به یک دلیل جدید دارید."
-    ],
-    "title_en": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-    "summary_en": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-    "content_en": [
-      "For decades, the paycheck got you out of bed. Now, you need a new reason."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-29492890",
-    "timestamp": "2026-12-28T01:34:29.351358Z",
-    "news_id": 3577
-  },
-  {
-    "title": "\"خانه با بالا رفتن سن احساس خصومت می کند\": ما 35000 دلار خرج کردیم تا خانه \"ابدی\" خود را برای دوران بازنشستگی خود امن کنیم",
-    "summary": "خانه 30 ساله ما برای پیر شدن در جای خود ساخته نشده است، اما ما نمی توانیم آن را ترک کنیم.",
-    "content": [
-      "خانه 30 ساله ما برای پیر شدن در جای خود ساخته نشده است، اما ما نمی توانیم آن را ترک کنیم."
-    ],
-    "title_en": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-    "summary_en": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-    "content_en": [
-      "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-55163284",
-    "timestamp": "2026-12-28T01:34:30.665704Z",
-    "news_id": 3576
-  },
-  {
-    "title": "محبوب ترین ستون Moneyist در سال 2026 متعلق به مردی 70 ساله بود که در Walmart کار می کرد",
-    "summary": "دیگر نامه های رایج مربوط به آینده تامین اجتماعی و اختلاف زناشویی بر سر سفر 8000 دلاری به ایتالیا بود.",
-    "content": [
-      "دیگر نامه های رایج مربوط به آینده تامین اجتماعی و اختلاف زناشویی بر سر سفر 8000 دلاری به ایتالیا بود."
-    ],
-    "title_en": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "summary_en": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-    "content_en": [
-      "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-88436405",
-    "timestamp": "2026-12-28T01:34:31.894113Z",
-    "news_id": 3575
-  },
-  {
-    "title": "فروش Boxing Day نسبت به سال قبل 11 درصد کاهش داشته است",
-    "summary": "طبق آمار و ارقام، فروش Boxing Day نسبت به سال 2025 11 درصد کمتر بوده است و خیابان های بزرگ بیشترین ضربه را به خود اختصاص داده است.",
-    "content": [
-      "طبق آمار و ارقام، فروش Boxing Day نسبت به سال 2025 11 درصد کمتر بوده است و خیابان های بزرگ بیشترین ضربه را به خود اختصاص داده است.",
-      "داده‌های منتشر شده توسط نرم‌افزار MRI نشان می‌دهد که ورود به تمام مقاصد خرده‌فروشی بریتانیا تا ساعت 17:00 به وقت گرینویچ روز شنبه کاهش یافته است، پس از آن که آمارهای اولیه ظهر حاکی از شروع ثابت فروش بوده است.",
-      "خیابان‌های مرتفع با کاهش 15.5 درصدی از سال 2025، شدیدترین کاهش را تجربه کردند و پس از آن پارک‌های خرده‌فروشی با 10.8 درصد قرار گرفتند.",
-      "MRI گفت که اگرچه این ارقام نشان می دهد که \"روز باکس کمتری نسبت به سال گذشته\" وجود دارد، اما آب و هوای ناآرام ممکن است تاثیر داشته باشد - و افزود که دوره پس از کریسمس \"به پایان رسیده است\" و خرده فروشان امیدوارند تا قبل از سال جدید بازدیدهای بیشتری داشته باشند.",
-      "بر اساس داده های اولیه MRI، تا ظهر روز شنبه در تمام مقاصد خرده فروشی بریتانیا 0.2 درصد کمتر از سطح سال گذشته بود.",
-      "MRI نشان می‌دهد که افت بعد از ظهر ممکن است ناشی از «وخیم‌تر شدن آب‌وهوا» باشد که می‌توانست «برخی از خریداران را از رفتن به بیرون منصرف کند»، به‌ویژه در بازدیدهای آرام‌تر برای خرید.",
-      "مراکز خرید که در ظهر 6 درصد افزایش را به ثبت رسانده بودند نیز با کاهش 2 درصدی نسبت به سال گذشته در محدوده منفی قرار گرفتند.",
-      "ام آر آی گفت: «روز باکسینگ دیگر صرفاً برای خرید نیست، مردم ممکن است برای لذت بردن از غذاخوری، سفرهای سینمایی و سایر فعالیت‌های تفریحی در کنار مرور فروش‌ها به شهرها و شهرها بروند، بنابراین آب و هوا ممکن است بر این تصمیم‌ها نیز تأثیر گذاشته باشد»."
-    ],
-    "title_en": "Boxing Day sales footfall down 11% year on year",
-    "summary_en": "The Boxing Day sales have seen 11% less footfall than 2025, with high streets hit the hardest, according to figures.",
-    "content_en": [
-      "The Boxing Day sales have seen 11% less footfall than 2025, with high streets hit the hardest, according to figures.",
-      "Data released by MRI Software showed footfall at all UK retail destinations by 17:00 GMT on Saturday was down, after preliminary midday figures suggested sales were off to a steady start.",
-      "High streets saw the sharpest decline with a 15.5% fall since 2025, followed by retail parks at 10.8%.",
-      "MRI said that although the figures suggest \"a more subdued Boxing Day than last year\", unsettled weather may have had an impact - adding that the post-Christmas period is \"far from over\" with retailers hoping for more visits before the New Year.",
-      "Footfall up until midday on Saturday across all UK retail destinations was 0.2% below last year's level, according to MRI's preliminary data.",
-      "MRI suggested the post-midday dip may have been driven by\"worsening weather\"which could have \"discouraged some shoppers from heading out\", particularly on more leisurely shopping visits.",
-      "Shopping centres, which had recorded a 6% increase at midday, also slipped into the negative territory with a 2% decrease on last year's footfall.",
-      "\"Boxing Day is no longer solely about shopping; people may be heading into towns and cities to enjoy dining, cinema trips and other leisure activities, alongside browsing the sales, so the weather may have influenced these decisions too,\" MRI said."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-    "timestamp": "2026-12-27T21:20:30.144080Z",
-    "news_id": 3574
-  },
-  {
-    "title": "برچسب ها را نگه دارید و بلافاصله بفروشید - چگونه از هدایای کریسمس ناخواسته درآمد کسب کنید",
-    "summary": "روز بعد از کریسمس است، و بیشتر ما هدیه‌ای را دریافت کرده‌ایم که دوست نداریم، سپس از درخواست رسید خیلی خجالت می‌کشیم تا بتوانیم آن را با چیز دیگری عوض کنیم.",
-    "content": [
-      "روز بعد از کریسمس است، و بیشتر ما هدیه‌ای را دریافت کرده‌ایم که دوست نداریم، سپس از درخواست رسید خیلی خجالت می‌کشیم تا بتوانیم آن را با چیز دیگری عوض کنیم.",
-      "ما می‌توانیم کالا را مجدداً هدیه کنیم یا اهدا کنیم، اما گزینه دیگری وجود دارد: فروش آن در یک پلت فرم دست دوم یا فروش مجدد.",
-      "در اینجا، کارشناسان نکات خود را در مورد چگونگی کسب درآمد از هدایای جشن ناخواسته و در عین حال اجتناب از دام ها به اشتراک می گذارند.",
-      "Jasmine Birtles، بنیانگذار MoneyMagpie، یک وب‌سایت مالی شخصی، می‌گوید بسیاری از مردم هنوز در روزهای بعد از کریسمس به دنبال معامله هستند و دیگران پول یا کوپن‌های هدیه را خرج می‌کنند.",
-      "بنابراین اگر می‌خواهید چیزی را بفروشید، بلافاصله آن را در پلتفرمی مانند eBay، Vinted، Facebook Marketplace یا Gumtree انجام دهید.",
-      "اقلام طراح و مارک می توانند به ویژه برای شکارچیان مقرون به صرفه جذاب باشند، اما مطمئن شوید که تمام بسته بندی ها، برچسب ها و برچسب ها را دست نخورده نگه دارید زیرا می تواند تفاوت زیادی در قیمت فروش ایجاد کند.",
-      "مراقب باشید چیزی را روی پلتفرمی بفروشید که هدیه دهنده ممکن است آن را ببیند. به عنوان مثال، اگر در فیس بوک دوستان هستید یا می دانید که آنها یک کاربر معمولی Vinted هستند، ممکن است بخواهید در جای دیگری لیست کنید.",
-      "ممکن است بتوانید با استفاده از یک سایت فروش مجدد تخصصی به جای یک پلتفرم عمومی مانند eBay، قیمت بالاتری دریافت کنید."
-    ],
-    "title_en": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "summary_en": "It's the day after Christmas, and most of us have received a present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.",
-    "content_en": [
-      "It's the day after Christmas, and most of us have received a present we don't like, then felt too embarrassed to ask for a receipt so we can exchange it for something else.",
-      "We could regift or donate the item, but there is another option: selling it on a secondhand or resale platform.",
-      "Here, experts share their tips on how to make money from unwanted festive gifts while avoiding pitfalls.",
-      "Many people are still looking for bargains in the days immediately after Christmas, and others are spending gift money or vouchers, says Jasmine Birtles, founder of MoneyMagpie, a personal finance website.",
-      "So if you're going to sell something then do it \"straight away\" on a platform like eBay, Vinted, Facebook Marketplace or Gumtree.",
-      "Designer and branded items can be especially attractive to bargain hunters but make sure you keep all the packaging, labels and tags intact as it can make a big difference to the selling price.",
-      "Beware though of selling something on a platform where the gift-giver may be likely to see it. For instance, if you're friends on Facebook or you know they're a regular Vinted user, you might want to consider listing somewhere else.",
-      "You may be able to get a higher price using a specialist resale site rather than a generalist platform like eBay."
-    ],
-    "category": "macro",
-    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-    "timestamp": "2026-12-27T21:20:33.271736Z",
-    "news_id": 3573
-  },
-  {
-    "title": "فروشگاه تاریخی پاریس BHV پس از 170 سال بسته شد",
-    "summary": "BHV Marais، فروشگاه شاخص زنجیره BHV، از سال 1856 در پاریس فعالیت می کند.",
-    "content": [
-      "BHV Marais، فروشگاه شاخص زنجیره BHV، از سال 1856 در پاریس فعالیت می کند.",
-      "یکی از معروف ترین فروشگاه های بزرگ پاریس، BHV Marais، پس از 170 سال فعالیت در روز یکشنبه درهای خود را برای همیشه می بندد.",
-      "این فروشگاه شاخص - معروف به فروش طیف گسترده ای از کالاها، از خودکارهای لوکس گرفته تا ظروف آشپزخانه کاربردی - در ساعت 19:00 به وقت محلی (18:00 GMT) و همچنین شعبه حومه آن در Le Chesnay-Rocquencourt بسته خواهد شد.",
-      "این شرکت در ماه نوامبر تحت فرآیند تجدید ساختار قرار گرفت و هیچ پیشنهادی برای خرید شرایط لازم را نداشت.",
-      "یک مشتری دائمی سابق، ماری هان فربورس، به خبرگزاری AFP گفت که بخشی از فرانسه در حال ناپدید شدن است زیرا \"این فروشگاه های بزرگ در حال دود شدن هستند\".",
-      "به گزارش Franceinfo، فرید 70 ساله از دوران کودکی مشتری BHV بوده است.",
-      "او به این رسانه گفت: مردم به هم می گفتند: آه، ما باید برویم BHV!",
-      "علاوه بر فروشگاه Marais، BHV Parly 2 - شعبه حومه آن در Le Chesnay-Rocquencourt - نیز در همان زمان بسته خواهد شد."
-    ],
-    "title_en": "Historic Paris BHV department store closes after 170 years",
-    "summary_en": "BHV Marais, the flagship store of the BHV chain, has been operating in Paris since 1856",
-    "content_en": [
-      "BHV Marais, the flagship store of the BHV chain, has been operating in Paris since 1856",
-      "One of the most famous department stores in Paris, the BHV Marais, is closing its doors permanently on Sunday after 170 years in business.",
-      "The flagship store - known for selling a vast range of goods, from luxury pens to practical kitchen utensils - will close at 19:00 local time (18:00 GMT), as will its suburban branch in Le Chesnay-Rocquencourt.",
-      "The company was placed under restructuring proceedings in November, and no takeover bids met the necessary conditions.",
-      "A former regular customer, Marie-HÃ©lÃ¨ne Ferbours, told the AFP news agency that a part of France was disappearing as \"these department stores are going up in smoke\".",
-      "Farid, 70, has been a BHV customer since childhood, according to Franceinfo.",
-      "He told the media outlet: \"People used to say to each other: 'Ah, we have to go to BHV! You're always going to get something because there are a thousand and one things there.'\"",
-      "As well as the Marais store, BHV Parly 2 - its suburban branch in Le Chesnay-Rocquencourt - will also close at the same time."
-    ],
-    "category": "markets",
-    "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
-    "timestamp": "2026-12-27T21:20:34.828739Z",
-    "news_id": 3572
-  },
-  {
-    "title": "رکورد عجله به دادگاه قبل از پایان تخلیه بدون تقصیر",
-    "summary": "مجموع لندن بالاترین رقم از سال 2015 بود، زمانی که ادعای اخراج بدون تقصیر در اوج قبلی خود بود.",
-    "content": [
-      "مجموع لندن بالاترین رقم از سال 2015 بود، زمانی که ادعای اخراج بدون تقصیر در اوج قبلی خود بود.",
-      "ارقام نشان می‌دهد که مالکان بدون ارائه دلیلی قبل از آخرین مهلت تخلیه بدون تقصیر، بی‌سابقه تعداد ادعاهای دادگاه را برای اخراج مستاجران مطرح کردند.",
-      "داده های وزارت دادگستری نشان می دهد که 12156 ادعای مالکیت تسریع شده در انگلیس و ولز بین ژوئیه تا سپتامبر وجود داشته است که 68 درصد نسبت به سال قبل افزایش داشته است.",
-      "لندن با 4833 مورد از هر 10 ادعا، 80 درصد افزایش نسبت به مدت مشابه سال گذشته داشته است.",
-      "به زوجی دستور داده شد که خانه برنت را که به مدت هفت سال از کلیسای انگلستان اجاره کرده‌اند را ترک کنند، از اینکه چگونه زندگی‌شان در بلاتکلیفی رها شده است، گفتند. صندوق اسقف نشین لندن گفت این خانه قرار است فروخته شود.",
-      "اخراج بدون تقصیر بر اساس بخش 21 قانون مسکن 1988 در انگلستان بر اساس قانون جدید حقوق اجاره نشینان در 1 می لغو شد، اما مالکانی که قبلاً اخطار داده بودند تا 31 ژوئیه فرصت داشتند تا رسیدگی دادگاه را آغاز کنند.",
-      "مجموع لندن بالاترین رقم از سال 2015 بود، زمانی که ادعاهای اخراج بدون تقصیر در اوج قبلی خود بود.",
-      "ارقام، ادعاها را به حساب می آورند نه اخراج ها. دعوی مالکی است که از دادگاه درخواست استرداد ملک خود را می کند و بسیاری از پرونده ها بدون اینکه مستاجر توسط ضابطان اخراج شود پایان می یابد."
-    ],
-    "title_en": "Record rush to court before no-fault evictions ended",
-    "summary_en": "London's total was the highest since 2015, when no-fault eviction claims were at their previous peak",
-    "content_en": [
-      "London's total was the highest since 2015, when no-fault eviction claims were at their previous peak",
-      "Landlords made a record number of court claims to evict tenants without giving a reason ahead of the final deadline for no-fault evictions, figures show.",
-      "Ministry of Justice data shows there were 12,156 accelerated possession claims in England and Wales between July and September, up 68% on a year earlier.",
-      "London accounted for four in 10 claims with 4,833, up 80% on the same period last year.",
-      "A couple ordered to leave the Brent home they have rented from the Church of England for seven years told of how their lives had been left \"in limbo\". The London Diocese Fund said the house was to be sold.",
-      "No-fault evictions under Section 21 of the Housing Act 1988 were abolished in Englandunder the new Renters' Rights Act on 1 Maybut landlords who had already served notice had until 31 July to start court proceedings.",
-      "London's total was the highest since 2015, when no-fault eviction claims were at their previous peak.",
-      "The figures count claims not evictions. A claim is a landlord asking a court for their property back and many cases end without a tenant being removed by bailiffs."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
-    "timestamp": "2026-12-27T21:20:37.321187Z",
-    "news_id": 3571
-  },
-  {
-    "title": "آمریکا و چین بر سر تمدید آتش بس تجاری به مدت شش ماه توافق کردند",
-    "summary": "شی جین پینگ، رهبر چین و دونالد ترامپ، رئیس جمهور چین در ماه می در پکن",
-    "content": [
-      "شی جین پینگ، رهبر چین و دونالد ترامپ، رئیس جمهور چین در ماه می در پکن",
-      "اسکات بسنت، وزیر خزانه داری و جیمیسون گریر، نماینده تجاری آمریکا، روز چهارشنبه اعلام کردند که ایالات متحده و چین برای تمدید آتش بس تجاری خود به مدت شش ماه توافق کرده اند.",
-      "این زوج در بیانیه ای گفتند که تمدید \"از اختلالات غیرضروری در اقتصاد جلوگیری می کند، در حالی که ما تلاش های خود را برای احیای صنایع مهم تشدید می کنیم.\"",
-      "این اقدام در حالی صورت می‌گیرد که دونالد ترامپ، رئیس‌جمهور ایالات متحده در حال بررسی این موضوع است که آیا قانون فراگیر دو حزبی برای تشدید محدودیت‌ها بر صادرات نیمه‌رساناهای پیشرفته آمریکا را تصویب کند، پیشنهادی که پکن از آن انتقاد کرده است.",
-      "وزارت بازرگانی چین این توافق را تایید کرد و گفت که طرفین برای \"توسعه پایدار\" روابط اقتصادی خود با یکدیگر همکاری خواهند کرد.",
-      "این وزارتخانه افزود که این تمدید به دنبال «توافق مهمی است که سران دو کشور» در آخرین دیدارشان در میامی در ماه جاری به دست آوردند.",
-      "بسنت در ایکس پست کرد که روابط واشنگتن با پکن پس از چهار دیدار «تاریخی» با رئیس جمهور شی جین پینگ، «قوی ترین روابطی است که تا به حال بوده است».",
-      "بسنت نوشت: ما به همکاری با همتایان چینی خود ادامه خواهیم داد تا یک رابطه تجاری ایجاد کنیم که تولید بیشتری را به ایالات متحده بازگرداند و در عین حال از امنیت ملی ما محافظت کند."
-    ],
-    "title_en": "US and China agree to extend trade truce by six months",
-    "summary_en": "Chinese leader Xi Jinping and President Donald Trump in Beijing in May",
-    "content_en": [
-      "Chinese leader Xi Jinping and President Donald Trump in Beijing in May",
-      "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
-      "The pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".",
-      "The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports -a proposal that Beijing has criticised.",
-      "China's Commerce Ministry confirmed the agreement, saying the sides will work together to \"promote the stable development\" of their economic ties.",
-      "The extension follows \"important consensus reached by the two heads of state\" during their most recent meeting in Miami this month, the Ministry added.",
-      "Bessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.",
-      "\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-    "timestamp": "2026-12-27T21:20:39.539174Z",
-    "news_id": 3570
-  },
-  {
-    "title": "فروش سبزیجات در سوپرمارکت 1p باعث خشم کشاورزان می شود",
-    "summary": "کشاورز راسل ابوت گفت که این بدترین سال برای فروش بوده است که تا به حال تجربه کرده است",
-    "content": [
-      "کشاورز راسل ابوت گفت که این بدترین سال برای فروش بوده است که تا به حال تجربه کرده است",
-      "فروش کیسه های سبزیجات به قیمت کمتر از 1 پوند در سوپرمارکت های بریتانیا با خشم کشاورزان روبرو شده است که می گویند فروش مستقیم آنها به مشتریان را تحت تأثیر قرار می دهد و پیام اشتباهی در مورد ارزش غذا می دهد.",
-      "یکی از کشاورزان که سبزیجات را از یک تریلر در سافولک می فروشد به بی بی سی گفت که فروش او به شدت کاهش یافته است و می گوید \"کاری که سوپرمارکت ها انجام داده اند این است که مرد کوچک را نابود کرده است\".",
-      "سوپرمارکت‌ها، از جمله موریسونز، آلدی و لیدل، یک وعده خرید سبزیجات کریسمس دارند، در حالی که سایر سوپرمارکت‌ها کیف‌هایی را به قیمت 8 دلار می‌فروشند.",
-      "کنسرسیوم خرده‌فروشی بریتانیا (BRC) گفت: «ارائه ارزش فوق‌العاده تهدیدی برای کشاورزی بریتانیا نیست» و سوپرمارکت‌ها «تمام راه‌ها را برای مقرون‌به‌صرفه نگه‌داشتن کریسمس انجام می‌دهند».",
-      "راسل ابوت، یک کشاورز زراعی از تاتینگ استون در سافولک، سبزیجاتی را از یک تریلر که در مزرعه او کاشته شده و با دست تراشیده شده اند، می فروشد.",
-      "او گفت کریسمس معمولاً یکی از شلوغ‌ترین زمان‌های آن‌ها بود، اما امسال شاهد «تعداد بسیار محدودی از مردم بودند که پایین آمدند»، عمدتاً فقط برای خرید سیب‌زمینی.",
-      "\"معمولاً ما در این فصل از سال وقت نداریم که نفس بکشیم، اما چیزها مثل قبل فروخته نمی شوند."
-    ],
-    "title_en": "Festive 1p supermarket veg sale causes farmer fury",
-    "summary_en": "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
-    "content_en": [
-      "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
-      "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
-      "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
-      "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p.",
-      "The British Retail Consortium (BRC) said \"offering outstanding value isn't a threat to British farming\" and that supermarkets were \"pulling out all the stops to keep Christmas affordable\".",
-      "Russel Abbott, an arable farmer from Tattingstone in Suffolk, sells vegetables from a trailer that are grown and hand cut on his farm.",
-      "He said Christmas was usually one of their busiest times but that this year they were seeing a \"very limited amount of people coming down\", mostly just to buy potatoes.",
-      "\"Normally we haven't got time to breathe this time of year but the stuff's not selling like it does."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-    "timestamp": "2026-12-27T21:20:42.241386Z",
-    "news_id": 3569
-  },
-  {
-    "title": "قیمت مصرف کننده ایالات متحده در ماه نوامبر کاهش یافت، اما نرخ سالانه همچنان 3.7٪ است.",
-    "summary": "اداره آمار کار روز پنجشنبه گزارش داد که قیمت های مصرف کننده در نوامبر کاهش یافت زیرا کاهش هزینه های انرژی به جبران تورم پایدار کمک کرد.",
-    "content": [
-      "اداره آمار کار روز پنجشنبه گزارش داد که قیمت های مصرف کننده در نوامبر کاهش یافت زیرا کاهش هزینه های انرژی به جبران تورم پایدار کمک کرد.",
-      "شاخص قیمت مصرف کننده، معیاری گسترده از هزینه های کالا و خدمات در سرتاسر اقتصاد ایالات متحده، در ماه 0.1% کاهش یافت و نرخ سالانه را به 3.7% رساند. هر دو قرائت مطابق با اجماع داوجونز بود.",
-      "بدون احتساب مواد غذایی و انرژی ناپایدار، CPI اصلی در ماه نوامبر 0.2 درصد افزایش یافت که نرخ سالانه را 2.9 درصد تعیین کرد، همچنین پیش بینی ها را برآورده کرد و نشان داد که فشار قیمت ها در مناطق کلیدی تعبیه شده است.",
-      "شاخص CPI در ماه اکتبر 0.4٪ افزایش یافته بود در حالی که قیمت های اصلی 0.3٪ افزایش یافته بود. BLS ارقام سالانه را در ماه اکتبر به دلیل تعطیلی دولت یک سال قبل منتشر نکرد، که توانایی اداره را برای جمع آوری داده های مرتبط محدود کرد.",
-      "سهام پس از انتشار سقوط کرد و بازدهی خزانه داری مخلوط شد.",
-      "این گزارش یک روز پس از آن منتشر شد که فدرال رزرو با اشاره به نیاز به کاهش نرخ تورم به هدف 2 درصدی بانک مرکزی، یک چهارم درصد افزایش نرخ بهره را تایید کرد. مقامات به اتفاق آرا افزایش یک چهارم واحدی را تایید کردند و نشان دادند که حداقل دو افزایش نرخ در سال 2027 را مشاهده می کنند، حتی در حالی که انتظار دارند تورم همچنان پایین تر بماند.",
-      "بر اساس سنج قیمت گذاری آتی FedWatch CME، بازارها همچنین با احتمال 80 درصدی افزایش دیگری در ژانویه قیمت گذاری کردند.",
-      "جورج براون، اقتصاددان ارشد شرودرز، می گوید: «تورم ممکن است همانطور که انتظار می رفت وارد شده باشد، اما دلیل کمی وجود دارد که فدرال رزرو احساس راحتی کند. در حالی که کاخ سفید ممکن است خواهان کاهش نرخ باشد، اقتصاد فریاد افزایش می‌دهد.»"
-    ],
-    "title_en": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "summary_en": "Consumer prices nudged lower in November as receding energy costs helped offset what otherwise has been persistent inflation, the Bureau of Labor Statistics reported Thursday.",
-    "content_en": [
-      "Consumer prices nudged lower in November as receding energy costs helped offset what otherwise has been persistent inflation, the Bureau of Labor Statistics reported Thursday.",
-      "Theconsumer price index, a broad-based measure of goods and services costs across the U.S. economy, declined 0.1% for the month, putting the annual rate at 3.7%. Both readings were in line with the Dow Jones consensus.",
-      "Excluding volatile food and energy, core CPI increased 0.2% in November, which set the annual rate at 2.9%, also meeting forecasts and signalling that price pressures were embedded in key areas.",
-      "The headline CPI had risen 0.4% in October while core prices had increased 0.3%. The BLS did not release annual figures in October due to the government shutdown a year prior, which limited the bureau's ability to collect relevant data.",
-      "Stocks tumbledfollowing the release and Treasury yields were mixed.",
-      "The report comes a day after the Federal Reserve approved aquarter percentage point increasein benchmark interest rates, citing a need to get inflation back down to the central bank's 2% target. Officials approved the quarter-point hike unanimously and indicated they see at least two rate rises in 2027 even while they expect inflation to continue to drift lower.",
-      "Markets also were pricing in about an 80% chance of another hike in January, according to the CME's FedWatch gauge of futures pricing.",
-      "\"Inflation may have come in as expected, but there is little reason for the Fed to feel comfortable,\" said George Brown, senior economist at Schroders. \"While the White House may be calling for rate cuts, the economy is crying out for hikes.\""
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108547570-1794323517569-gettyimages-2300828388-US-NEW_YORK-US_INFLATION-SEPTEMBER-RISE.jpeg?v=1794323558&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:20:45.932762Z",
-    "news_id": 3568
-  },
-  {
-    "title": "مانیتور CNBC/NRF نشان می‌دهد که رشد خرده‌فروشی به پایین‌ترین حد خود در ۱۸ ماه گذشته رسیده است، اما هزینه‌های تعطیلات ادامه دارد",
-    "summary": "بر اساس آخرین مانیتور خرده فروشی CNBC/NRF، مخارج خرده فروشی ایالات متحده در ماه نوامبر کم بود، اما خریداران با شروع فصل خرید بسیار مهم تعطیلات، وارد عمل شدند.",
-    "content": [
-      "بر اساس آخرین مانیتور خرده فروشی CNBC/NRF، مخارج خرده فروشی ایالات متحده در ماه نوامبر کم بود، اما خریداران با شروع فصل خرید بسیار مهم تعطیلات، وارد عمل شدند.",
-      "خرده‌فروشی در ماه حدود 0.2 درصد بر اساس فصلی تعدیل شده به 562.8 میلیارد دلار افزایش یافت. فروش تعدیل شده فصلی در نوامبر نسبت به ماه مشابه سال قبل 3.4 درصد افزایش یافت که ضعیف ترین نرخ رشد 12 ماهه از ژوئن 2025 را نشان می دهد.",
-      "مخارج اصلی خرده فروشی، بدون هزینه رستوران، 0.3 درصد نسبت به ماه افزایش یافت و به 455.6 میلیارد دلار رسید. برای سال، هزینه های اصلی 3.3 درصد افزایش یافت که کمترین افزایش از نوامبر 2024 است.",
-      "دسته بندی هزینه های مربوط به تعطیلات بیش از اعداد عنوان افزایش یافته است و نسبت به سال قبل 4.6 درصد افزایش یافته است. محصولات الکترونیکی و لوازم خانگی با رشد 7.6 درصدی و محصولات دیجیتال با 6.4 درصد افزایش، منجر به افزایش قیمت شدند.",
-      "نوامبر شامل جمعه سیاه و دوشنبه سایبری، دو مورد از نمادین ترین رویدادهای خرید سالانه در ایالات متحده بود.",
-      "فدراسیون ملی خرده‌فروشی اعلام کرد که در طول دوره پنج روزه که با روز شکرگزاری شروع شده و با دوشنبه سایبری پایان می‌یابد، نزدیک به 220 میلیون مصرف‌کننده خرید کرده‌اند. طبق این گزارش، متوسط ​​خریداران حدود 346.73 دلار برای خریدهای مربوط به تعطیلات هزینه کرده اند که بالاترین سطح از سال 2019 است.",
-      "مارک متیوز، اقتصاددان NRF، آن را \"شروعی قوی برای فصل تعطیلات\" خواند.",
-      "خرج کردن بیشتر همیشه به معنای خرید بیشتر نیست، زیرا تورم قیمت بسیاری از محصولات را در سال گذشته افزایش داده است، از جمله در برخی از دسته های مربوط به تعطیلات. بر اساس داده های دولت فدرال، قیمت اسباب بازی در سال 2026 به بالاترین سطح خود در حدود هفت سال گذشته رسید."
-    ],
-    "title_en": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-    "summary_en": "U.S.retailspending remained subdued in November but shoppers came out in force as the all-important holiday shopping season kicked off, according to the latest CNBC/NRF Retail Monitor.",
-    "content_en": [
-      "U.S.retailspending remained subdued in November but shoppers came out in force as the all-important holiday shopping season kicked off, according to the latest CNBC/NRF Retail Monitor.",
-      "Retail sales climbed about 0.2% in the month on a seasonally adjusted basis to $562.8 billion. Seasonally adjusted sales rose 3.4% in November from the same month a year ago, marking the weakest 12-month growth rate since June 2025.",
-      "Core retail spending, which excludes restaurant spending, rose 0.3% month over month to $455.6 billion. For the year, core spending rose 3.3%, the smallest increase since November 2024.",
-      "Holiday-related spending categories increased more than the headline numbers, rising 4.6% from a year earlier. The gains were led by electronics and appliances, up 7.6%, and digital products, up 6.4%.",
-      "November containedBlack Friday and Cyber Monday, two of the most iconic annual shopping events in the U.S.",
-      "An all-time high of nearly 220 million consumers shopped during the five-day period beginning with Thanksgiving and ending with Cyber Monday, the National Retail Federation said. The average shopper spent about $346.73 on holiday-related purchases, the highest level since 2019, it said.",
-      "NRF economist Mark Matthews called it a \"strong start to the holiday season.\"",
-      "Spending more doesn't always mean buying more, asinflationhas pushed up the price of many products over the past year, including in some holiday-related categories. Toy prices in 2026 rose to theirhighest levelsin about seven years, according to federal government data."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:20:49.803930Z",
-    "news_id": 3567
-  },
-  {
-    "title": "بر اساس این گزارش، از دست دادن مشاغل سطح ابتدایی ناشی از هوش مصنوعی می تواند سالانه 11 میلیارد دلار برای اقتصاد ایالات متحده هزینه داشته باشد",
-    "summary": "بر اساس گزارش جدیدی که روز پنجشنبه منتشر شد، فرصت‌های شغلی کمتر برای فارغ‌التحصیلان دانشگاهی در نتیجه هوش مصنوعی می‌تواند منجر به ضربه چند میلیارد دلاری به اقتصاد ایالات متحده و کاهش سایر بخش‌های نیرو...",
-    "content": [
-      "بر اساس گزارش جدیدی که روز پنجشنبه منتشر شد، فرصت‌های شغلی کمتر برای فارغ‌التحصیلان دانشگاهی در نتیجه هوش مصنوعی می‌تواند منجر به ضربه چند میلیارد دلاری به اقتصاد ایالات متحده و کاهش سایر بخش‌های نیروی کار شود.",
-      "به گفته Implan، یک شرکت تحلیل اقتصادی، دریافت کنندگان مدرک اخیر با بازار کار سخت تری روبرو هستند که درآمد کمتر و قدرت خرج کمتری را برای آنها به همراه خواهد داشت. در مجموع، ایمپلن تخمین می زند که تولید ناخالص داخلی ایالات متحده ممکن است سالانه حدود 11 میلیارد دلار در نتیجه این مشاغل از دست رفته از دست بدهد.",
-      "نادژ انگومسی، اقتصاددان در Implan که این تحلیل را انجام داد، گفت: \"این نگران کننده است. من معتقدم که اقتصاد در حال تغییر ساختاری است.\" ما هنوز اثرات کامل را نمی دانیم.",
-      "محاسبات Implan از تخمین‌های دفتر سرشماری استفاده می‌کند که نشان می‌دهد کارفرمایان ایالات متحده در صنایعی که در معرض هوش مصنوعی قرار دارند، ۱۵۹۰۰۰ کارگر کمتر بین ۲۲ تا ۲۴ سال از زمانی که OpenAI در اواخر سال ۲۰۲۲ راه‌اندازی کرد، ChatGPTin را استخدام کرده‌اند.",
-      "علاوه بر از دست دادن مشاغل صنعت در معرض هوش مصنوعی، ایمپلن دریافت که حدود 79500 نقش اضافی به دلیل کاهش مرتبط در فعالیت اقتصادی و مخارج مصرف کننده از دست رفته است.",
-      "به عبارت دیگر، ایمپلن دریافت که به ازای هر دو شغل از دست رفته در زمینه‌های مرتبط با هوش مصنوعی، حدود یک موقعیت اضافی ارائه خدمات - مانند کوتاه کردن موهای آن کارگران یا خدمت به آنها در رستوران - نیز ناپدید می‌شود.",
-      "نگومسی هشدار داد که میزان کامل اختلال اقتصادی ممکن است مدتی طول بکشد تا خود را نشان دهد. به عنوان مثال، نگومسی گفت که تعداد کمتر کارکنان دانش در سطح پایه می تواند به معنای کمتر شدن متخصصان با درآمد بالاتر در نیروی کار باشد. این گزارش نشان داد که دولت ممکن است سالانه حدود 2.5 میلیارد دلار مالیات از دست بدهد.",
-      "نگومسی گفت: \"به نظر من، شما شاهد انقباض در اقتصاد خواهید بود.\" \"اقتصاد کوچکتر می شود... زیرا پایه مالیاتی کوچکتر شده است.\""
-    ],
-    "title_en": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-    "summary_en": "Fewerwhite-collar jobopportunities foryoung college graduatesas a result ofartificial intelligencecould result in a multibillion-dollar hit to the U.S. economy and shrink other areas of the workforce,...",
-    "content_en": [
-      "Fewerwhite-collar jobopportunities foryoung college graduatesas a result ofartificial intelligencecould result in a multibillion-dollar hit to the U.S. economy and shrink other areas of the workforce, according to a new report released Thursday.",
-      "Recent degree recipients are facing a tougher job market that will leave them with lower earnings and less spending power, according to Implan, an economic analysis firm. In total, Implan estimates that the U.S. gross domestic product could lose out on around$11 billion annuallyas a result of these lost jobs.",
-      "\"This is alarming. I believe that the economy is undergoing a structural change,\" said Nadège Ngomsi, an economist at Implan who conducted the analysis. \"We don't know the full effects yet.\"",
-      "Implan's calculation uses estimates from aCensus Bureau working paperthat found U.S. employers in AI-exposed industries hired 159,000 fewer workers between the ages of 22 and 24 since OpenAI launchedChatGPTin late 2022.",
-      "On top of the AI-exposed industry job losses, Implan found that around 79,500 additional roles were lost due to the related decline in economic activity and consumer spending.",
-      "In other words, Implan found that for every two of the jobs lost in AI-related fields, around one extra position providing services — such as cutting those workers' hair or serving them at restaurants — also disappeared.",
-      "Ngomsi warned that the full extent of the economic disruption could take a while to show itself. For example, Ngomsi said fewer entry-level knowledge workers can mean fewer higher-earning specialists in the workforce later. And the government could lose about $2.5 billion in taxes per year, the report found.",
-      "\"In my opinion, you're going to see a contraction in the economy,\" Ngomsi said. \"The economy is going to get smaller ... because the tax base has gotten smaller.\""
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/103696500-RTX2FKQ8.jpg?v=1683655745&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:20:55.069134Z",
-    "news_id": 3566
-  },
-  {
-    "title": "پترسون: کوین وارش برای نجات وال استریت سوار نمی شود - یا به ترامپ لطفی نمی کند",
-    "summary": "فروش سهام در بازار سهام، کوین وارش، رئیس فدرال رزرو را از افزایش نرخ بهره باز نمی دارد، اگر فکر می کند که این امر موجه است. رئیس جمهور هم این کار را نخواهد کرد.",
-    "content": [
-      "فروش سهام در بازار سهام، کوین وارش، رئیس فدرال رزرو را از افزایش نرخ بهره باز نمی دارد، اگر فکر می کند که این امر موجه است. رئیس جمهور هم این کار را نخواهد کرد.",
-      "این زیر متن کنفرانس مطبوعاتی وارش در چهارشنبه بود. رئیس‌جمهور نگرانی‌های خود در مورد بازار سهام را کم اهمیت جلوه داد، بازاری که در حین صحبت‌های او به فروش رفت و از لابی مستقیم دونالد ترامپ، رئیس‌جمهور آمریکا با مدیران همکار فدرال رزرو وارش برای کاهش نرخ بهره جلوگیری کرد.",
-      "در عوض، وارش دیدگاه اصلی خود را درباره اینکه چگونه فدرال رزرو می تواند بر اقتصاد تأثیر بگذارد، تکرار کرد. از طریق شرایط مالی، به ویژه ایجاد اعتبار انجام می شود. تا زمانی که وارش معتقد است که نرخ‌های بهره فدرال‌رزرو شکاف بین آنچه آمریکایی‌ها می‌خواهند بخرند و آنچه کسب‌وکارها می‌توانند ارائه کنند، کم نمی‌کند، او فدرال رزرو را مجبور می‌کند تا به افزایش آنها ادامه دهد.",
-      "او گفت: «کاری که ما در اینجا باید انجام دهیم، سخت‌تر کردن شرایط مالی است. او با نگاهی به اوراق قرضه، کالاها و ارز از جمله عوامل دیگر قضاوت می کند.",
-      "کمیته بازار آزاد فدرال که ریاست آن را وارش بر عهده دارد، روز چهارشنبه به اتفاق آرا به افزایش یک چهارم واحدی نرخ بهره رای داد که دومین بار در دوره تصدی وارش بود. وارش و اعضای دیگر فدرال رزرو، برای رسیدن به این تصمیم، تلاطم قابل توجهی در بازارهای مالی در چند هفته گذشته را ارزیابی کردند و قضاوت کردند که این نوسانات چیزی برای نگرانی نیست.",
-      "یا حداقل، برای وارش، فروش مبتنی بر فناوری برای تغییر دیدگاه اصلی او مبنی بر قوی بودن اقتصاد و نیاز به نرخ‌های بهره بالاتر برای کاهش تقاضا برای تطابق با عرضه نسبتاً محدود کافی نبود.",
-      "وارش خاطرنشان کرد که اولین افزایش فدرال رزرو در دوره تصدی وی، در سپتامبر، گرفتن اعتبار را برای برخی شرکت های ضعیف تر دشوارتر کرد و سرمایه گذاران را تحت فشار قرار داد تا در مورد اینکه آیا سرمایه گذاری های خاص واقعاً درآمد مورد انتظارشان را برمی گرداند، تجدید نظر کنند.",
-      "اما فقط به این دلیل که اعتبار در برخی از گوشه‌های اقتصاد کمیاب‌تر می‌شود، به این معنی نیست که در کل کمیاب است، همانطور که وارش آن را توصیف کرد."
-    ],
-    "title_en": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "summary_en": "A stock market sell-off won't stop Federal Reserve Chairman Kevin Warsh fromraising interest ratesif he thinks it is warranted. Neither will the president.",
-    "content_en": [
-      "A stock market sell-off won't stop Federal Reserve Chairman Kevin Warsh fromraising interest ratesif he thinks it is warranted. Neither will the president.",
-      "That was the subtext of Warsh's press conference Wednesday. The chairman downplayed his concerns about the equity market, which proceeded to sell off as he spoke, and brushed off President Donald Trump'sunusually direct lobbyingof Warsh's fellow Fed governors to cut rates.",
-      "Instead, Warsh reiterated his core view of how the Fed can affect the economy. It runs through financial conditions, especially credit creation. So long as Warsh believes that the Fed's interest rates aren't closing the gap between what Americans want to buy and what businesses can deliver, he will push the Fed tokeep raising them.",
-      "\"What we've got to do here is tighten financial conditions,\" he said. He judges that by looking at bonds, commodities and foreign exchange, among other factors, he said.",
-      "The Federal Open Market Committee, which Warsh chairs, voted unanimously Wednesday to raise interest rates by a quarter point, the second time it has done so under Warsh's tenure. In getting to that decision, Warsh and his fellow Fed members evaluated significant turbulence in financial markets over the past few weeks and judged that the volatility wasn't something to worry about.",
-      "Or at least, for Warsh, the tech-driven sell-off wasn't enough to change his core view that the economy is strong and requires higher interest rates to bring down demand to match relatively constrained supply.",
-      "Warsh noted that the Fed's first hike of his tenure, inSeptember, made it harder for some weaker firms to get credit and was pushing investors to reconsider whether certain investments would really return the revenue they expected.",
-      "But just because credit is getting scarcer in some corners of the economy doesn't mean it's scarce overall, as Warsh described it."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108567597-1796845551789-gettyimages-2308470690-Federal_Reserve_Announces_Last_Interest_Rate_Decision_Of_2026.jpeg?v=1796858220&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:20:58.685679Z",
-    "news_id": 3565
-  },
-  {
-    "title": "پترسون: چرا این می تواند آخرین جلسه خسته کننده فدرال رزرو باشد؟",
-    "summary": "هنگامی که فدرال رزرو برای تعیین نرخ های بهره تشکیل می شود، تنش بر دنیای مالی دامن می زند. با این حال خود این ملاقات یک ماجرای خیره کننده خسته کننده است.",
-    "content": [
-      "هنگامی که فدرال رزرو برای تعیین نرخ های بهره تشکیل می شود، تنش بر دنیای مالی دامن می زند. با این حال خود این ملاقات یک ماجرای خیره کننده خسته کننده است.",
-      "19 شرکت کننده در کمیته بازار آزاد فدرال، بخش زیادی از جلسه دو روزه را صرف خواندن بیانیه های آماده شده طولانی در پرونده می کنند، و کاملاً آگاه هستند که در آینده مورد قضاوت قرار خواهند گرفت.",
-      "اگر رئیس کوین وارش راه خود را داشته باشد، به زودی به پایان خواهد رسید. دسامبر می تواند آخرین جلسه خسته کننده فدرال رزرو را رقم بزند.",
-      "وارش از فدرال رزرو می‌خواهد تا مجموعه‌ای از تغییرات سیاستی، از جمله رویه ده‌ها ساله انتشار متن کامل دو روزه نشست را که پس از پنج سال تاخیر منتشر می‌شود، در نظر بگیرد.",
-      "وارش حق دارد که فدرال رزرو را وادار کند تا رویه هایی را که بحث در بانک مرکزی را به بن بست می زند بازنگری کند و نگاه اجمالی اخیر به نحوه انجام کارها به گونه ای متفاوت امیدوارکننده بود. اما در مورد این اصلاحات و سایر اصلاحات، او باید نشان دهد که چیزی بیش از تغییر به خاطر تغییر می خواهد. چالش وارش در حالی که از صحبت کردن درباره ایده هایش به عملی کردن آنها می گذرد این است که به شکاکان خود ثابت کند که تغییرات منجر به سیاست پولی بهتری می شود.",
-      "فدرال رزرو لحظه دشواری برای ملاقات دارد. قیمت ها در اکتبر نسبت به سال قبل 3.8 درصد افزایش یافت که با شاخص هزینه های مصرف شخصی اندازه گیری شد. برای کاهش آن، فدرال رزرو باید نرخ بهره را افزایش دهد تا سیل مخارج هوش مصنوعی را کاهش دهد، اما باید از بی ثبات کردن تعادل ظریف در بازار کار جلوگیری کند.",
-      "فدرال رزرو به مردم مدیون است که صریح ترین بحث را در مورد این مسائل داشته باشد، اما اصلاحات تنها زمانی معنا پیدا می کند که فدرال رزرو را در مطالعه و پاسخگویی بهتر به اقتصاد بهتر کند. در غیر این صورت آنها به عنوان یک مسئولیت پذیری ناامید کننده برخورد خواهند کرد.",
-      "برای بسیاری از سنت‌گرایان فدرال رزرو، ایده‌های وارش از نابخردانه تا بدعت آمیز متغیر است. او متحدان برجسته کمی در محافل سیاست پولی دارد. علیرغم رای وارش به افزایش نرخ بهره، رئیس جمهور دونالد ترامپستیل از او حمایت می کند. اما او از هر دو طرف آشکار است. اقتصاددانان MAGA از تصمیم فدرال رزرو در ماه سپتامبر برای افزایش یک چهارم واحدی نرخ بهره غوغا می کنند، در حالی که لیبرال ها او را به عنوان یک «جوراب خیمه شب بازی» برای ترامپ رد می کنند، همانطور که سناتور الیزابت وارن می گوید."
-    ],
-    "title_en": "Peterson: Why this could be the last boring Fed meeting",
-    "summary_en": "Tension grips the financial world when theFederal Reserveconvenes to set interest rates. Yet the meeting itself is a stunningly tedious affair.",
-    "content_en": [
-      "Tension grips the financial world when theFederal Reserveconvenes to set interest rates. Yet the meeting itself is a stunningly tedious affair.",
-      "The 19 participants on the Federal Open Market Committee spend much of the two-day session reading lengthy prepared statements into the record, all too aware they will be judged in posterity.",
-      "If ChairmanKevin Warshhas his way, that will soon end.Decembercould mark the last boring Fed meeting.",
-      "Warsh wants the Fed to consider araft of policy changes, including to the decades-old practice of releasing the full two-day transcript of the meeting, which is published after afive-year delay.",
-      "Warsh is right to push the Fed to reconsider practices that deaden debate at the central bank, and a recent glimpse of how he would do things differently was promising. But on this and other reforms, he needs to demonstrate that he wants more than change for change's sake. Warsh's challenge as he moves from talking about his ideas to putting them into practice is to prove to his skeptics that the changes will result in better monetary policy.",
-      "The Fed has a difficult moment to meet.Prices rose by 3.8%in October from the year before, as measured by the personal consumption expenditures index. To get that down, the Fed may need toraise interest ratesto slow a flood of artificial intelligence spending, but it must avoid destabilizing a delicate balance in the labor market.",
-      "The Fed owes it to the public to have the most frank discussion it can about these issues, but reforms only make sense if they make the Fed better at reading and responding to the economy. Otherwise they will come across as ducking accountability.",
-      "For many Fed traditionalists, Warsh's ideas range from ill-advised to heretical. He has few prominent allies in monetary policy circles. PresidentDonald Trumpstill backs him, despite Warsh's vote to raise interest rates. But he is exposed on both sides. MAGA economists are seething over the Fed's September decision to raise interest rates by a quarter point, while liberals dismiss him as a \"sock puppet\" for Trump, as Sen.Elizabeth Warrenputs it."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108363276-1789501070290-gettyimages-2291885891-FED_SYMPOSIUM.jpeg?v=1789501252&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:21:02.572546Z",
-    "news_id": 3564
-  },
-  {
-    "title": "آزمایش برنامه ریزی جانشین پروری 3 تریلیون دلاری چین برای \"شکوفایی مشترک\" پکن",
-    "summary": "پکن - معماران فهرست ثروتمندان Hurun چین اکنون به رهبران کسب و کار نسل دوم نگاه می کنند که «در حفظ ثروت خانواده و خلق ارزش جدید موفق عمل می کنند» که نشان دهنده توجه فزاینده ملی به این موضوع است.",
-    "content": [
-      "پکن - معماران فهرست ثروتمندان Hurun چین اکنون به رهبران کسب و کار نسل دوم نگاه می کنند که «در حفظ ثروت خانواده و خلق ارزش جدید موفق عمل می کنند» که نشان دهنده توجه فزاینده ملی به این موضوع است.",
-      "رتبه بندی جدید که در 29 نوامبر با شرکت بیمه غول AXA منتشر شد، نشان دهنده یک فوریت فزاینده در چین برای تضمین ثبات برای حدود 3 میلیون شرکت که عمدتاً متعلق به خانواده هستند، برای انتقال نسل در پنج تا 10 سال آینده است.",
-      "گنجاندن در لیست نسل بعدی بر اساس عواملی مانند میزان ارزش ایجاد شده توسط یک جانشین پس از تصدی مسئولیت، توانایی نوآوری و ایجاد مشاغل جدید است.",
-      "رایان لین از بای‌فرانت لاو می‌گوید: «بیشتر ثروت‌های خصوصی بزرگ توسط یک نسل از بنیان‌گذاران ساخته شده‌اند که در دهه‌های 1980 و 1990 شروع به کار کردند، و بسیاری از آنها اکنون در دهه شصت و هفتاد زندگی خود هستند. \"تغییر تمرکز از \"چه کسی پول به دست آورده\" به \"چه کسی آن را به ارث می برد و اداره می کند\" نشان می دهد که نخبگان بیشتر شبیه یک طبقه مستقر هستند که چیزی برای انتقال دارند، نه فقط گروهی از بنیانگذاران.\"",
-      "لین گفت: «ثروت موروثی با هدف سیاستی کاهش شکاف ثروت همراه است و چین هنوز هیچ مالیات بر ارث یا دارایی ندارد.",
-      "سرکوب شرکت‌های فناوری توسط پکن، درست بیش از پنج سال پیش، زمانی رخ داد که شی جین پینگ، رئیس‌جمهور چین بر نیاز به حمایت از ثروت متوسط ​​برای همه - یا \"شکوفایی مشترک\" تاکید کرد.",
-      "اما شی در اوایل سال گذشته در دیداری نادر با کارآفرینان چینی از جمله جک ما از علی بابا، به لزوم تاکید آنها بر پرورش جانشینان تجاری اشاره کرد. قانون ارتقاء بخش خصوصی بعدی که به طور کلی بهبود حاکمیت داخلی نامیده می شود.",
-      "هنری جی، شریک شرکت حقوقی ژونگ لون، پکن، ثروت خصوصی و مالیات گفت: چندین اختلاف ارثی پر هرج و مرج در شرکت‌های چینی در سال‌های اخیر علاقه به برنامه‌ریزی جانشین پروری و کاهش ریسک‌های مربوط به توانایی یک کسب‌وکار را برای بقا افزایش داده است."
-    ],
-    "title_en": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-    "summary_en": "BEIJING — The architects of China's Hurun rich list are now looking at second-generation business leaders \"whoexcel at preserving family wealthand creating new value,\" reflecting growingnational atten...",
-    "content_en": [
-      "BEIJING — The architects of China's Hurun rich list are now looking at second-generation business leaders \"whoexcel at preserving family wealthand creating new value,\" reflecting growingnational attentionon the issue.",
-      "The new rankings, released Nov. 29 with insurance giantAXA, signal a growing urgency in China to ensure stability for an estimated3 million, largely family-owned, companies set for generational transition in the next five to 10 years.",
-      "Inclusion in the next-generation list was based on factors such as how much value a successor created after taking over, ability to innovate and build new businesses.",
-      "\"Most of the large private fortunes were built by one generation of founders who started out in the 1980s and 1990s, and many of them are now in their sixties and seventies,\" said Ryan Lin of Bayfront Law. \"The shift in focus from 'who made the money' to 'who inherits and runs it' shows that the elite is starting to look more like an established class with something to pass on, not just a group of founders.\"",
-      "\"Inherited wealth sits uneasily with a policy goal of narrowing wealth gaps, and China still has no inheritance or estate tax,\" Lin said.",
-      "Beijing's crackdown on tech companies just over five years ago came as Chinese PresidentXi Jinpingemphasized the need to support moderate wealth for all — or \"common prosperity.\"",
-      "But ina rare meeting with Chinese entrepreneursincluding Alibaba's Jack Ma early last year, Xi noted the need for them to emphasizecultivation of business successors. A subsequent private sector promotion law called broadly forimproving internal governance.",
-      "Several chaotic inheritance disputes at Chinese companies in recent years have increased interest in succession planning and on reducing risks around a business' ability to survive, said Henry Ji, partner of Zhong Lun Law firm, Beijing, private wealth and tax."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108563174-1796283613464-gettyimages-2256640969-Exchange_Rate.jpeg?v=1796283704&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:21:06.426221Z",
-    "news_id": 3563
-  },
-  {
-    "title": "قیمت ریسک: چشم انداز بیمه گران در سال 2027 در میان طوفان ها، جنگ و ال نینو",
-    "summary": "از زلزله ژوئیه ژاپن و سیل در چین و تایلند تا درگیری خاورمیانه، سال 2026 با بلایای طبیعی و آشفتگی ژئوپلیتیکی مشخص شد.",
-    "content": [
-      "از زلزله ژوئیه ژاپن و سیل در چین و تایلند تا درگیری خاورمیانه، سال 2026 با بلایای طبیعی و آشفتگی ژئوپلیتیکی مشخص شد.",
-      "کارشناسان صنعت به CNBC گفتند که چگونه خسارات کمتر ناشی از فاجعه و افزایش حق بیمه خطر جنگ، بازار بیمه را در سال 2026 شکل داده است و همچنین در سال 2027 چه چیزی در انتظار بیمه گذاران و بیمه شدگان است.",
-      "به گفته آنا زیسویلر، رئیس بیمه اتکایی اموال و تلفات سوئیس ری در آسیای جنوب شرقی، هند، هنگ کنگ، تایوان و کره جنوبی، خسارات نسبتاً ضعیف ناشی از بلایای طبیعی، درآمد سرمایه گذاری بالاتر و آزادسازی ذخایر به حفظ سودآوری بیمه‌گران غیرزندگی در سال 2026 کمک کرده است.",
-      "در واقع، علیرغم یک سری رویدادهای شدید آب و هوایی در سراسر جهان، سال 2026 به عنوان یک سال نسبتاً ملایم برای بیمه‌گران از نظر خسارات ناشی از بلایای طبیعی شکل می‌گیرد.",
-      "موسسه Swiss Re تخمین می زند که خسارات بیمه شده جهانی ناشی از بلایای طبیعی از 112 میلیارد دلار در سال 2025 به 90 میلیارد دلار کاهش یافته و برای اولین بار در هفت سال گذشته به زیر 100 میلیارد دلار رسیده است. این کاهش تا حد زیادی به یک فصل طوفان غیرعادی آرام در اقیانوس اطلس شمالی نسبت داده شده است.",
-      "به گفته ترنس ویلیامز، رئیس ریسک تجاری آسیا و اقیانوسیه در Aon، تنش های ژئوپلیتیکی بازار بیمه خطر جنگ، به ویژه برای تجارت کشتیرانی و انرژی که در مناطق در معرض درگیری فعالیت می کنند، متزلزل کرده است.",
-      "در تنگه هرمز، حق بیمه اضافی خطر جنگ معمولاً حدود 0.15٪ تا 0.25٪ ارزش یک کشتی قبل از تشدید درگیری در خاورمیانه بود. ویلیامز گفت که قیمت های گزارش شده برای برخی از کشتی های پرخطر در سال 2026 به 7.5 تا 12.5 درصد رسیده است و تاکید کرد که این موارد استثنایی هستند.",
-      "به گفته کریستی لی، مدیر ارشد و رئیس بخش تجزیه و تحلیل در آژانس رتبه‌بندی بیمه AM Best، علیرغم افزایش حق بیمه‌های خطر جنگ، شرکت‌های بیمه بزرگ جهانی و بیمه‌گرهای اتکایی با تعدیل قیمت‌ها برای سفرهای فردی و اجرای استانداردهای سخت‌گیرانه بیمه، نسبت‌های ترکیبی سالمی را حفظ کرده‌اند."
-    ],
-    "title_en": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-    "summary_en": "From Japan's July earthquake and floods in China and Thailand to the Middle East conflict, 2026 was marked by natural disasters and geopolitical turmoil.",
-    "content_en": [
-      "From Japan's July earthquake and floods in China and Thailand to the Middle East conflict, 2026 was marked by natural disasters and geopolitical turmoil.",
-      "Industry experts told CNBC how lower catastrophe losses and rising war-risk premiums shaped the insurance market in 2026, as well as what lies ahead for insurers and policyholders in 2027.",
-      "Relatively muted insured losses from natural disasters, higher investment income and reserve releases have helped sustain profitability among non-life insurers in 2026, according to Anna Ziswiler, Swiss Re's head of property and casualty reinsurance for Southeast Asia, India, Hong Kong, Taiwan and South Korea.",
-      "Indeed, despite a series of extreme weather events around the world, 2026 is shaping up to be a relatively mild year for insurers in terms of catastrophe losses.",
-      "Swiss Re Instituteestimates thatglobal insured losses from natural disasters fell to $90 billion from $112 billion in 2025, dropping below $100 billion for the first time in seven years. It attributed the decline largely to an unusually quiet North Atlantic hurricane season.",
-      "Geopolitical tensions have rattled the war-risk insurance market, particularly for shipping and energy businesses operating in conflict-exposed areas, according to Terence Williams, head of commercial risk for Asia Pacific at Aon.",
-      "In the Strait of Hormuz, additional war-risk premiums were typically around 0.15% to 0.25% of a vessel's value before the escalation of conflict in the Middle East. Williams said that reported quotations for certain high-risk vessels reached 7.5% to 12.5% in 2026, stressing that these were exceptional cases.",
-      "Despite rising war-risk premiums, major global insurers and reinsurers have maintained healthy combined ratios by adjusting prices for individual voyages and enforcing strict underwriting standards, according to Christie Lee, senior director and head of analytics at insurance ratings agency AM Best."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1798084141&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:21:10.128556Z",
-    "news_id": 3562
-  },
-  {
-    "title": "نشانگر درخت کریسمس به مخارج محتاطانه مصرف کننده اشاره می کند",
-    "summary": "شروع کند در درخت کریسمس در ایالات متحده یک علامت هشدار اولیه برای تحلیلگران وال استریت است.",
-    "content": [
-      "شروع کند در درخت کریسمس در ایالات متحده یک علامت هشدار اولیه برای تحلیلگران وال استریت است.",
-      "یک نظرسنجی اخیر توسط Wolfe Research نشان داد که خریداران منتظرند تا دستمزد بعدی خود را برای خرید یک درخت بخرند، و بررسی‌های صنعتی نشان می‌دهد که مصرف‌کنندگان از دکوراسیون تعطیلات خود کم می‌کنند. تحلیلگران وال استریت مدت‌هاست فروش درختان را به عنوان فشارسنج اولیه سلامت خانوار دنبال می‌کنند.",
-      "با افزایش 3.8 درصدی شاخص قیمت مخارج مصرف شخصی در اکتبر نسبت به سال قبل، پیش‌بینی می‌شود که آمریکایی‌ها در سال جاری حدود 6.4 میلیارد دلار برای درختان هزینه کنند.",
-      "اسپنسر هانوس، مدیر و تحلیلگر ارشد تحقیقاتی وولف ریسرچ، فروش درخت کریسمس را یکی از کلیدی ترین «قناری ها در معادن زغال سنگ» می داند که نشان می دهد مصرف کننده چگونه در فصل تعطیلات پیش می رود. ما فکر می‌کنیم که این نشان‌دهنده فشاری است که مصرف‌کنندگان با آن مواجه هستند و همچنان از حقوق و دستمزد به چک زندگی می‌کنند.»",
-      "نظرسنجی این شرکت از فروشندگان درختان شهر نیویورک تصویری را به تصویر می کشد. حدود 73 درصد از فروشندگان انتظار دارند فروش نسبت به سال گذشته ثابت یا کاهش یابد و 55 درصد نیز گفتند که تقاضا \"بدتر\" است.",
-      "ولف دریافت که چندین فروشنده شهر نیویورک قبلاً مایل به چانه زنی بودند و برخی شک داشتند که همه درختان خود را بفروشند.",
-      "بر اساس تجزیه و تحلیل Wolfe از داده های موقعیت مکانی تلفن های همراه، ترافیک پیاده در سبدی از مغازه های بزرگ کریسمس در ایالات متحده 1.8٪ نسبت به سال، به دنبال کاهش 1.7٪ در سال 2025 کاهش یافت.",
-      "او گفت که کندی این فصل با داده‌های ضعیف‌تر کارت اعتباری در چند هفته گذشته مطابقت دارد. ردیاب اختصاصی Wolfe \"Cristmas Destination\" به سال 2026 متلاطم اشاره می کند."
-    ],
-    "title_en": "Christmas tree indicator points to cautious consumer spending",
-    "summary_en": "A sluggish start at the U.S. Christmas tree lots is flashing an early warning sign for Wall Street analysts.",
-    "content_en": [
-      "A sluggish start at the U.S. Christmas tree lots is flashing an early warning sign for Wall Street analysts.",
-      "A recent survey by Wolfe Research found shoppers waiting until their next paycheck to buy a tree, and industry surveys show consumers cutting back on holiday décor. Wall Street analysts have long tracked tree sales as an early barometer of household health.",
-      "With October's personal consumption expenditures price index rising3.8% from a year earlier, the roughly$6.4 billion Americansare projected to spend on trees this year offers insight into household finances.",
-      "Spencer Hanus, director and senior research analyst at Wolfe Research, views Christmas tree sales as one of the key \"canaries in the coal mines\" for how the consumer is faring heading into the holiday season. \"We think this is indicative of the pressure consumers are facing and still living paycheck to paycheck.\"",
-      "The firm's survey of New York City tree vendors paints a subdued picture. About 73% of vendors expect sales to be flat or down from last year, and 55% said demand was \"worse.\"",
-      "Several New York City vendors were already willing to bargain, with some doubting they'd sell all their trees, Wolfe found.",
-      "Foot traffic at a basket of large U.S. Christmas shops fell 1.8% year over year, following a 1.7% decline in 2025, according to Wolfe's analysis of cellphone location data.",
-      "The slowdown this season, he said, aligns with weaker credit card data over the last couple of weeks. Wolfe's proprietary \"Christmas Destination\" tracker points to a choppy 2026."
-    ],
-    "category": "markets",
-    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108573321-1797952941566-108573321-1797522811966-gettyimages-2308329996-2308329996.jpg?v=1797952957&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:21:13.667855Z",
-    "news_id": 3561
-  },
-  {
-    "title": "احتمال خروج لوتنیک از تجارت پس از استماع سنا کاهش می یابد",
-    "summary": "به نظر می رسد شهادت هاوارد لوتنیک وزیر بازرگانی در مقابل کمیته بانکی سنا در روز پنجشنبه باعث شد تا معامله گران پیش بینی بازار فکر کنند که جایگاه او در دولت ترامپ قوی تر از گذشته است.",
-    "content": [
-      "به نظر می رسد شهادت هاوارد لوتنیک وزیر بازرگانی در مقابل کمیته بانکی سنا در روز پنجشنبه باعث شد تا معامله گران پیش بینی بازار فکر کنند که جایگاه او در دولت ترامپ قوی تر از گذشته است.",
-      "سفته بازان در Kalshinow 41% احتمال می دهند که Lutnick دیگر وزیر بازرگانی تا 1 مارس 2027 نباشد، در مقایسه با قبل از جلسه استماع، زمانی که آنها بالای 60% بودند. احتمال اینکه او قبل از آوریل از میادین خارج شود 50-50 است، در حالی که احتمال اینکه او تا ژوئیه برود فقط اندکی به 62 درصد کاهش یافته است.",
-      "در مورد Kalshi، قراردادها با استفاده از بیانیه های رسمی کاخ سفید، وزارت بازرگانی و رسانه های خبری مختلف حل و فصل می شوند.",
-      "شهادت لوتنیک مورد حمایت رئیس جمهور دونالد ترامپ قرار گرفت که گفت مدیر عامل سابق کانتور فیتزجرالد \"بسیار خوب از خود دفاع کرد\" زیرا با سؤالات سختی روبرو شد. پس از افشای رابطه مدیر عامل انویدیا جنسن هوانگ با جاسوس چینی، سناتورها در کاپیتول هیل، لوتنیک را در مورد کنترل‌های صادراتی دولت کباب کردند.",
-      "تغییر در شانس بازار پیش‌بینی نشان می‌دهد که معامله‌گران فکر می‌کنند که Lutnick بهتر از هوانگ که در اوایل ماه جاری در برابر همان کمیته ظاهر شد، رفتار کرد. احتمال خروج هوانگ از انویدیاروس پس از استماع پلتفرم‌های بازار پیش‌بینی وجود دارد.",
-      "دیدگاه ها در سنا متفاوت بود، جایی که حتی برخی از سناتورهای جمهوری خواه موقعیت لوتنیک را در دولت زیر سوال بردند.",
-      "سناتور جان کندی، رئیس جمهوری آمریکا در جلسه استماع به لوتنیک گفت: \"شما واقعاً به رئیس جمهور ایالات متحده آسیب می زنید.\"",
-      "افشا: CNBC و Kalshi یک رابطه تجاری دارند که شامل جذب مشتری و سرمایه گذاری اقلیت است."
-    ],
-    "title_en": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "summary_en": "Commerce SecretaryHoward Lutnick'stestimony in front of theSenate banking committeeon Thursday appears to have made traders onprediction marketsthink his footing in the Trump administration is stronge...",
-    "content_en": [
-      "Commerce SecretaryHoward Lutnick'stestimony in front of theSenate banking committeeon Thursday appears to have made traders onprediction marketsthink his footing in the Trump administration is stronger than before.",
-      "Speculators onKalshinow place 41% odds that Lutnick is no longer commerce secretary by March 1, 2027, down from before the hearing, when they were above 60%. Chances that he is out before April are 50-50, while the odds that he's gone by July only fell slightly to 62%.",
-      "On Kalshi, contracts are resolved using official statements from the White House, Commerce Department and a variety of news outlets.",
-      "Lutnick's testimony received support from PresidentDonald Trump, who said the former CEO of Cantor Fitzgerald \"defended himself very well\" as he faced tough questions. Senators on Capitol Hill grilled Lutnick on the administration'sexport controlsfollowing the revelation ofNvidiaCEOJensen Huang'srelationship with analleged Chinese spy.",
-      "The change in prediction market odds reflects traders thinking that Lutnick handled himself better than Huang, who appeared before the same committee earlier this month. Odds on prediction market platforms that Huang would depart Nvidiarose after his hearing.",
-      "Views were different in the Senate, where even some Republican senators questioned Lutnick's position in the administration.",
-      "\"You're really hurting the president of the United States,\" Sen. John Kennedy, R-La., told Lutnick at the hearing, \"and I think you're hurting your country.\"",
-      "Disclosure: CNBC and Kalshi have a commercial relationship that includes customer acquisition and a minority investment."
-    ],
-    "category": "forex_gold",
-    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-    "image": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&w=1920&h=1080",
-    "timestamp": "2026-12-27T21:21:16.756647Z",
-    "news_id": 3560
   }
 ]
